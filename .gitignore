@@ -1,0 +1,9 @@
+/cache/
+/output/
+*.log
+*.tmp
+*.class
+*.jar
+!installer/setup.jar
+.DS_Store
+Thumbs.db
