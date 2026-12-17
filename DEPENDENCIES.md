@@ -13,3 +13,7 @@ The installer verifies these downloads against the SHA-256 values in manifest.ts
 - [fragmentum-5.6.0+1.21.1-fabric.jar](https://modrinth.com/mod/fragmentum/version/Ua27Rp88)
 
 Other bundled components retain their notices and license files in the finished JAR. This package does not include Minecraft, the optional private resource packs or a game account.
+
+## Included in 7.16.3
+
+The package includes [Hands-On Vanilla 1.4.1](https://modrinth.com/mod/handson-vanilla/version/N37MbkAD) and [Diegesis beta.27](https://modrinth.com/mod/diegesis/version/oVu62lKK) by Pocky under MIT. Both license notices are included in the JAR. The bundled Mebahel API 1.2.6 and Elder Scrolls Core 1.4.6 identify their license as CC0-1.0. Embercrest registers the lockpick recipe through professions.

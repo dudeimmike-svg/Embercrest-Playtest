@@ -1,5 +1,13 @@
-# 7.12.30 test scope
+# 7.16.3 playtest
 
-The Minecraft 1.21.1 integrated-server run passed 14 checks. Both client and server reported a standing height of 2.5 blocks and the idle mesh spanned 0.0 to 2.5 blocks. Summoning, the preview, recall, attack animation, three Shards, Shard height and an unrelated companion were checked. The smaller Shards stand 1.525 blocks tall.
+The installer reproduced the tested full JAR byte for byte using nine cached upstream files. A local dedicated Fabric server with synthetic players checked 15 backpack variants and 581 item names. It checked whole stacks, splits, merges, locked rows, stale clicks, and custom renames.
 
-Local assembly using the nine cached upstream files reproduced the tested JAR byte for byte. Live downloads were unavailable in the build environment. Windows launcher behavior, remote multiplayer and older world upgrades are unverified.
+## Please check in game
+
+1. Equip a backpack, place supplies in its last row, and use a crafting table and a furnace. Check that splitting, merging and reopening preserve the correct counts.
+2. Press the inventory key with an empty cursor. Check camera recovery and the Embercrest backpack, armor and accessory slots.
+3. Try a locked chest and confirm that the loot window opens only after the lock clears. Check shared loot with another player.
+4. Verify material labels on new, renamed and existing equipment. Check Featherfall effects and audio with another player.
+5. Try a fresh world first. Use a backup copy for any save upgrade test.
+
+Client interactions, Windows launcher behavior, authenticated multiplayer, shader rendering, and older save upgrades still need playtesting.
