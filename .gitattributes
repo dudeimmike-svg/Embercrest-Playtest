@@ -1,0 +1,7 @@
+* text=auto
+*.bin binary
+*.jar binary
+*.png binary
+*.cmd text eol=crlf
+*.sh text eol=lf
+*.tsv text eol=lf
