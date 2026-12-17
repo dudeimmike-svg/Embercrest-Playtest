@@ -1,6 +1,6 @@
 # 7.16.3 playtest
 
-The installer reproduced the tested full JAR byte for byte using nine cached upstream files. A local dedicated Fabric server with synthetic players checked 15 backpack variants and 581 item names. It checked whole stacks, splits, merges, locked rows, stale clicks, and custom renames.
+The installer reproduced the tested full JAR byte for byte on Java 21 starting with an empty cache and downloading all nine dependencies from Modrinth. A local dedicated Fabric server with synthetic players checked 15 backpack variants and 581 item names. It checked whole stacks, splits, merges, locked rows, stale clicks, and custom renames.
 
 ## Please check in game
 

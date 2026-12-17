@@ -8,6 +8,8 @@ This is a playable test build. Use a fresh profile and a new world. Keep your re
 
 ## Install
 
+**Already downloaded 7.16.3 and seeing a 404 for Villages?** [Download the repaired setup.jar](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/setup.jar), replace the file of the same name inside the extracted `installer` folder and run `Install.cmd` again. Keep your existing payload and cache. The game JAR is unchanged.
+
 1. Install [Java 21](https://adoptium.net/temurin/releases/?version=21) and set up [Fabric](https://fabricmc.net/use/installer/) for Minecraft Java 1.21.1. Launch the clean profile once and quit.
 2. [Download the playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) and extract it into a fresh folder. Keep the installer, payload, and manifest together.
 3. On Windows, double-click **Install.cmd**. On macOS or Linux, open a terminal in the extracted folder and run `sh install.sh`. The first run needs internet access. If Java isn't found, check that `java -version` reports Java 21.
