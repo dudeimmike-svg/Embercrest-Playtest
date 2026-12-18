@@ -1,7 +1,7 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-echo Embercrest 7.16.3 - Player Test
+echo Embercrest 8.9.0 Preview 17 - Player Test
 where java >nul 2>nul
 if errorlevel 1 (
   echo Install Java 21 and make it available on PATH, then try again.
