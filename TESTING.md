@@ -1,35 +1,116 @@
-# Embercrest 9.8 Preview 22 — Quest journal and events
+# Embercrest 9.9 Preview 17 — Siege Warfare
 
-This single playtest build combines the work planned for Previews 8–22. It builds on Preview 7. Use Minecraft Java 1.21.1, Fabric and Java 21. Back up your world. Replace the old full JAR on clients and the server with one matching Preview 22 full JAR. The test kit is for a fresh local server. See its README before running it.
+Use matching full JARs on the server and client with Minecraft Java 1.21.1, Fabric and Java 21. Back up your world before replacing the previous Embercrest JAR. Existing Preview 16 outposts retain their guards, equipment, assignments, formations, injuries, road status and raid timers. All three new fortifications start unbuilt.
 
-## Finding a quest
+## Fortify an outpost
 
-Press the grave accent key (the key below Esc on most US keyboards). Rebind Quest journal in Controls if needed. Journal → Quests also opens it. Left and right arrow keys switch tabs. Use the filter above the list to choose Nearby, Available, Active, Ready, Expiring, Suggested or Pinned. The All tab omits completed quests. Scroll the list and the details separately.
+Crouch and right-click the standing banner of a completed outpost with a stick in your main hand and your other hand empty. Select **Fortify**, choose **Build** and confirm within five seconds. Each improvement belongs to the whole outpost. You can buy them in any order with ordinary emeralds, even without guards. Work stops during raid warnings, combat and regrouping. If someone else upgrades the post first, review the refreshed report before spending.
 
-In a town, open Town → Available or use Local quests in resident dialogue. Talk to the named resident or use the noticeboard to accept. The directory samples up to 40 loaded adults within 96 blocks and includes nearby bounty postings. It displays one contact per distinct contract kind and generation. Your level and class affect suggestions. A level recommendation is not an eligibility rule. The server makes the final decision.
+| Defense | Emeralds | Effect |
+|---|---|---|
+| Reinforced walls | 16 | Adds 30 seconds to the first wave and cuts the road closure after defeat from one game day to half a day. |
+| Watchtower | 24 | Adds 15 seconds of warning and 24 blocks of nominal protection. Forts reach 120 blocks and supply posts reach 168. |
+| Ballista | 28 | Fires at a visible commander first, then the closest visible raider within 32 blocks. Deals 12 base damage with a four-second reload. |
 
-Check Story for the Hearth and local chapters. Check Side for nearby party objectives and guild work. Adventure includes expeditions, bounties and the travelers. Completed combines previous town claim flags with up to 150 recent local receipts. Older claims may lack reward details.
+Walls and towers give site bonuses without placing or replacing any blocks. The ballista is a temporary model that returns when the post is active. Its instant shots leave an orange trail and only target the current raid. If the report says the ballista is blocked, clear a flat 3×3 pad just beyond a corner. Center it five blocks along each axis from the banner. Provide solid footing within two blocks of banner level and two blocks of air above. The engine checks every two seconds. Use **Refresh** for its current status. Keeping the central banner preserves improvements during repairs. Removing it retires the outpost and its upgrades.
 
-## Following objectives
+## Recruit the Iron Watch
 
-Use Track to add a row, Focus to prioritize it, Fold to hide the second line and Atlas to select its region. For gather or common hunting objectives, any suitable target in the issuing region counts. A map point may represent the town center until the recipient loads. The optional trail shows a direction across nearby loaded ground. It does not find a walkable route through walls or caves.
+Crouch and right-click the standing banner at a completed outpost with a stick in your main hand. Keep your off hand empty. Choose **Recruit** and click again within five seconds to pay eight ordinary emeralds from your inventory. Your character must be alive, in survival mode, within six blocks and allowed to build there. **Refresh** requests a current report. Order permissions expire after a minute. While you remain at the banner, Refresh can renew the report during a long fight. Review a refreshed report before repeating an expired order. After five minutes, inspect the banner again. **Blueprint** shows the construction checks.
 
-Use HUD to switch corners, size, background, event count, automatic tracking, chime, marker density and trail. Five contracts and a separate set of events can be tracked. A short screen shows only the rows that fit. The main HUD visibility and tracker scale also apply.
+The roster belongs to the outpost and is shared with other eligible builders. Forts have two slots and supply posts have three. The third guard waits in reserve if you remove any supplies. Replacing them restores the slot without another fee. Breaking the central banner retires the roster without a refund. Repairing a damaged wall keeps the hires.
 
-## Completing a quest
+The watch uses custom Human, High Elf, Dwarf, Orc, Undead and Beastkin models over iron golem AI and collision. Appearance stays consistent by banner and guard slot. Race and player class have no effect on price, stats or eligibility. Keep open ground outside the entrances. A guard defeated in combat rests for one game day and returns automatically. One patrol order covers the entire watch.
 
-Follow the gold question mark. A resident with multiple eligible quests offers Turn in all. Each claim uses normal server checks. A failed claim stops the batch without undoing earlier successes. Bounties still require the board. Individual commissions, fixtures, couriers and votes retain their own conditions. The generic Turn in button works only where the server accepts a claim. Cycle rotates the active contract. Manage opens its original actions.
+- **Hold gates** stations guards outside the entrances.
+- **Perimeter** circles the fort about 15 blocks from its banner.
+- **Town road** patrols up to 36 blocks toward the sponsoring town. If the link fails, the watch covers the perimeter until it returns.
 
-Nearby party members with an active contract appear under Side within 32 blocks in the same dimension. Select Sync quest for an eligible contract at the issuing settlement. Match objectives and stay close for shared credit. Claim rewards individually. Personal deliveries and specialty work may be restricted.
+## Choose roles and a formation
 
-## Events
+Choose **Tactics** at a completed banner. Select a role in each guard's row and a formation for the squad. Changes are free. Every role works with any race, rank and equipment tier. Resting guards retain their new assignment when they return. Restore supplies to change a reserve guard's role.
 
-Check Events for live encounters, invitations, boss bars, dungeon rooms, treasury raids, town defense, convoys, regional dangers, relief, seasonal hunts, fairs, lunar activity and visitor reunions. Pin an optional event to follow it. Event rows depend on live reports and can disappear when the source expires or the player leaves. Use Relief to see supply quantities. Dedicated combat displays remain available. The tracker cannot infer unreported timers, unannounced locked quests or undiscovered dungeon coordinates.
+Tactics stay open before a raid and during its warning. The server locks changes during combat. Choose **Refresh** at the 15-second regroup to give new orders before the flankers arrive. Nearby builders share the same roster. If someone else issues orders first, the server shows their changes for review.
 
-Suggested checks with two clients
+| Role | Combat behavior |
+|---|---|
+| Shield infantry | Intercepts approaching first-wave raiders within eight blocks. Grants Resistance I to itself and visible guards within seven blocks during a fight. |
+| Archer | Shoots one visible enemy up to 26 blocks away for 5 base damage. Each shot has a 1.5-second cooldown. |
+| Battle mage | Favors clusters within 20 blocks. Deals 4 base damage and slows the target and visible raiders within four blocks of it for three seconds. Frost has a three-second cooldown. |
 
-1. Enter a town with no quests. Compare the directory and actual offers. Revisit with five accepted contracts.
-2. Select a gather quest, open Atlas and move across the issuing region. Check progress and the transition to a return marker.
-3. Sync an eligible contract within 32 blocks and compare progress inside and outside the sharing range.
-4. Turn in two eligible jobs to one resident. Verify credits and inventory on both clients and reconnect.
-5. Enter a timed encounter while tracking five quests. Resize the HUD and check that the event clears on completion or departure.
+Rank boosts ranged damage. Ranged guards defend themselves in melee inside three blocks. Gold and blue particle trails mark instant hits. These attacks use line of sight and do not leave collectible ammunition. Attack intervals assume 20 server ticks per second.
+
+- **Gates** covers entrances close to the banner.
+- **Ring** spaces guards about 13 blocks from the banner to cover different directions.
+- **Wedge** faces the nearest attack with shield infantry first and ranged guards behind them.
+
+Formation orders apply during the alert and battle. Guards can leave position to engage enemies, and terrain affects how close they get to the assigned location. The watch resumes its regular patrol afterward. A useful first setup at a supply post is a shield, an archer and a mage in Wedge.
+
+## Improve a guard
+
+Choose **Armory** in the garrison. Each row shows the guard's race, rank, wins, equipment and recovery timer. Click the desired upgrade, check the price and click again within five seconds. Use **Refresh** to request the latest server report. Press Escape to return to the garrison.
+
+| Equipment | Price for this step | Max health bonus |
+|---|---|---|
+| Watch mail | Included with hire | None |
+| Reinforced | 12 ordinary emeralds | 15% |
+| Starsteel | 20 more ordinary emeralds | 30% |
+
+Each upgrade applies to one guard. Wounded guards can be equipped while resting. A third guard in reserve keeps the current kit and can be upgraded once supplies return. Equipment adds the extra health capacity without clearing prior damage. The custom weapons, shields and armor are part of the guard model.
+
+| Rank | Successful defenses | Attack damage bonus |
+|---|---|---|
+| Recruit | 0–1 | None |
+| Veteran | 2–4 | 10% |
+| Captain | 5 or more | 20% |
+
+A guard must be present at the warning and survive the entire defense on duty. Late hires, fallen guards and replacements earn no credit for that battle. Promotions are announced at victory. Rank and armor improve independently.
+
+## Defend the outpost
+
+Newly completed outposts can face a raid in the early part of the night after three game days of world time. Peaceful and disabled hostile or patrol spawning prevent attacks. Only loaded posts with an eligible living survival character within 80 blocks deploy units. Hired guards are optional.
+
+The warning gives you 45 seconds to rally, or a full minute with a watchtower. Follow the urgent event in the quest tracker, Quest Journal or Regional Atlas. Defeat the first wave within two minutes, or two and a half with reinforced walls. Guards join the fight automatically. These times assume 20 server ticks per second.
+
+The first wave brings a Siege Commander, a Breaker and a Runner. A supply post attracts a second Runner. The commander refreshes Resistance I on visible allies within 14 blocks every two seconds. Kill the commander or separate the group to let the buff expire. The same quest pin keeps counting down as you finish the wave. Breakers prefer guards and hit hard. Runners move faster and favor nearby players. Shield infantry can intercept them.
+
+After the first victory at a post, the next assault adds a second wave. The tracker shows both waves under the same event. Clear the first wave, regroup at the banner for 15 seconds and then defeat the flankers within 60 seconds. A Runner and a Breaker approach between the gates without a commander. After three victories there are three flankers. They split up to pursue nearby defenders. The largest assault has seven raiders across both waves. A successful defense counts for the post even when you fight without guards.
+
+- **Win** and the road stays open. After any resolved battle the next attack waits at least five game days.
+- **Run out of time** and the road loses patrol coverage. The outskirts are contested for one game day, or half a day with reinforced walls. Protection returns automatically if the town is still active. The raid system never removes blocks or empties containers.
+- **Leave the area** with all participating players, unload the site, or restart the server and the attack ends without a loss. The raid cannot restart until at least one game day after the warning. If terrain prevents a complete wave, the same rule applies.
+
+## Start a frontier project
+
+Open the Regional Atlas and press **B** for a north-up construction plan. Look for untamed land within 768 blocks of an active chartered town and at least 224 blocks from other registered outposts. Foreign property, protected land, contested ground and hostile territory cannot host a new project. The game checks a seven-by-seven footprint in the Overworld. The world can hold up to 128 outposts.
+
+On a level site, set one stone-brick block into the ground at the center. Plant any standing banner on top of it. With a survival character, crouch and use a stick in your main hand on the banner. Leave your other hand empty. The inspection screen names the linked town if registration succeeds. Otherwise it describes the site problem. Register before building. Adding roads or expanding a nearby settlement can change which land qualifies.
+
+## Build and inspect
+
+The banner block is the reference height. The inspection screen shows the last survey. Hover over tiles for instructions. Green means that a block passed the inspection. Crouch and use the stick again for a fresh check.
+
+1. At each corner, three blocks out along both axes, stack three logs from banner height. Ordinary or stripped Overworld logs work. The four posts require 12 logs.
+2. Between the posts on each side, build two-high walls using cobblestone, stone bricks or both. Leave the central entrance on each side free. The four walls require 32 blocks. The game ignores the entrance spaces.
+3. Place a torch or lantern on each post. Soul variants also work.
+4. To upgrade, place one barrel immediately west of the banner, another immediately east and a bell immediately north, all at banner height. Contents remain yours.
+
+There are 49 core checks including the banner and its base as one check. The three supply checks are separate. Construction does not move blocks, charge inventory, read container contents or generate a building. Anyone who can build there can contribute.
+
+## What changes on the map
+
+- Unfinished sites show as projects and grant no protection. Right-click their Atlas symbols to track them or look in Quest Journal → Events. The three closest unpinned projects can appear alongside pinned sites. Construction does not consume a regular quest slot.
+- A completed fort has a nominal 96-block protection radius. The upgraded supply post reaches 144 blocks. A watchtower adds 24 blocks to either radius. Terrain shapes the edges. A direct patrol corridor reaches 24 blocks either side of the line to the original sponsoring town. This does not pave a physical road or spawn free guards. Dens, hostile sites and siege losses retain their existing priority.
+- The nearest eligible town sponsors the project. Losing that sponsor suspends the corridor. The fort keeps its own protection and will not automatically switch to another town.
+- Removing supplies reduces the radius. Damage to the required perimeter suspends protection and its route until repaired. Breaking the central banner retires the project on the next loaded inspection. The game checks approximately every two seconds while the territory system is active. Unloaded sites retain the last verified state. Reopen the Atlas to refresh its shading.
+- For existing towns, each recognized developed district adds 12 blocks of nominal protection, up to four districts. A completed Watch project adds 24 more. These bonuses are shared by all characters and do not change construction costs.
+
+## Playtest checklist
+
+- Open an existing world copy. Check your character, guards and original outpost assignments. Confirm that a second builder cannot repeat a purchase from an outdated report.
+- Give the ballista a clear corner and watch it target the commander. Block its line of sight and check that it does not shoot through a wall.
+- Track the same raid from warning through the commander's defeat and regroup. Confirm that the countdown continues and the event clears after the last wave.
+- Revisit a fortified site after a restart and check the Atlas boundary. Confirm that damaged or repaired defenses update the road link.
+- Try a full ten-row quest tracker alongside an urgent event. Check turn-ins, character changes and companion orders.
+
+For a bug report, include the installed build, client or server, steps to reproduce and the relevant part of latest.log. Remove private information before posting.
