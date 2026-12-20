@@ -1,8 +1,24 @@
-# Embercrest 9.9 Preview 17 — Siege Warfare
+# Embercrest 9.9.0 playtest
+
+Use a copy of your world and characters. Both the client and server need Embercrest 9.9.0. Move old equipment preview patches to a folder outside mods before you start the client. The full build includes the equipment changes through Preview 70.
+
+## Equipment checks
+
+1. Open the inventory and a loot chest. Hover over armor, a weapon and a ring. Check level requirements, materials, primary stats, gains and losses.
+2. Hold Shift and compare the worn and new item columns. On a small screen, use Page Up and Page Down to read all pages. Hold Alt to see the original tooltip.
+3. Try a ring with both ring slots filled. Hold Ctrl or Command to compare the second slot. Check that the indicated slot and values change.
+4. Hover over a piece that completes an armor set. Check which tier it activates and whether replacing another set piece would cost you a bonus. Try a two-handed weapon while holding a shield, then try a bow with a quiver.
+5. Run **/ecmotion**, choose **Outfit**, then **Try on**. Preview several bag items. Press **C** to compare them with your current gear at the same angle. Use **Restore** and **Discard all**. Check that no actual items moved, including after a relog.
+6. Switch between nearby, distant and inventory motion settings. Save, restart and check that the settings persist. Confirm that walking in armor adds no extra armor sounds.
+
+When reporting a visual issue, include your GUI scale, race, class, relevant gear and active resource packs. For a crash, include the relevant part of latest.log after removing private details.
+
+## Outpost regression checks from Preview 17
+
 
 Use matching full JARs on the server and client with Minecraft Java 1.21.1, Fabric and Java 21. Back up your world before replacing the previous Embercrest JAR. Existing Preview 16 outposts retain their guards, equipment, assignments, formations, injuries, road status and raid timers. All three new fortifications start unbuilt.
 
-## Fortify an outpost
+### Fortify an outpost
 
 Crouch and right-click the standing banner of a completed outpost with a stick in your main hand and your other hand empty. Select **Fortify**, choose **Build** and confirm within five seconds. Each improvement belongs to the whole outpost. You can buy them in any order with ordinary emeralds, even without guards. Work stops during raid warnings, combat and regrouping. If someone else upgrades the post first, review the refreshed report before spending.
 
@@ -14,7 +30,7 @@ Crouch and right-click the standing banner of a completed outpost with a stick i
 
 Walls and towers give site bonuses without placing or replacing any blocks. The ballista is a temporary model that returns when the post is active. Its instant shots leave an orange trail and only target the current raid. If the report says the ballista is blocked, clear a flat 3×3 pad just beyond a corner. Center it five blocks along each axis from the banner. Provide solid footing within two blocks of banner level and two blocks of air above. The engine checks every two seconds. Use **Refresh** for its current status. Keeping the central banner preserves improvements during repairs. Removing it retires the outpost and its upgrades.
 
-## Recruit the Iron Watch
+### Recruit the Iron Watch
 
 Crouch and right-click the standing banner at a completed outpost with a stick in your main hand. Keep your off hand empty. Choose **Recruit** and click again within five seconds to pay eight ordinary emeralds from your inventory. Your character must be alive, in survival mode, within six blocks and allowed to build there. **Refresh** requests a current report. Order permissions expire after a minute. While you remain at the banner, Refresh can renew the report during a long fight. Review a refreshed report before repeating an expired order. After five minutes, inspect the banner again. **Blueprint** shows the construction checks.
 
@@ -26,7 +42,7 @@ The watch uses custom Human, High Elf, Dwarf, Orc, Undead and Beastkin models ov
 - **Perimeter** circles the fort about 15 blocks from its banner.
 - **Town road** patrols up to 36 blocks toward the sponsoring town. If the link fails, the watch covers the perimeter until it returns.
 
-## Choose roles and a formation
+### Choose roles and a formation
 
 Choose **Tactics** at a completed banner. Select a role in each guard's row and a formation for the squad. Changes are free. Every role works with any race, rank and equipment tier. Resting guards retain their new assignment when they return. Restore supplies to change a reserve guard's role.
 
@@ -46,7 +62,7 @@ Rank boosts ranged damage. Ranged guards defend themselves in melee inside three
 
 Formation orders apply during the alert and battle. Guards can leave position to engage enemies, and terrain affects how close they get to the assigned location. The watch resumes its regular patrol afterward. A useful first setup at a supply post is a shield, an archer and a mage in Wedge.
 
-## Improve a guard
+### Improve a guard
 
 Choose **Armory** in the garrison. Each row shows the guard's race, rank, wins, equipment and recovery timer. Click the desired upgrade, check the price and click again within five seconds. Use **Refresh** to request the latest server report. Press Escape to return to the garrison.
 
@@ -66,7 +82,7 @@ Each upgrade applies to one guard. Wounded guards can be equipped while resting.
 
 A guard must be present at the warning and survive the entire defense on duty. Late hires, fallen guards and replacements earn no credit for that battle. Promotions are announced at victory. Rank and armor improve independently.
 
-## Defend the outpost
+### Defend the outpost
 
 Newly completed outposts can face a raid in the early part of the night after three game days of world time. Peaceful and disabled hostile or patrol spawning prevent attacks. Only loaded posts with an eligible living survival character within 80 blocks deploy units. Hired guards are optional.
 
@@ -80,13 +96,13 @@ After the first victory at a post, the next assault adds a second wave. The trac
 - **Run out of time** and the road loses patrol coverage. The outskirts are contested for one game day, or half a day with reinforced walls. Protection returns automatically if the town is still active. The raid system never removes blocks or empties containers.
 - **Leave the area** with all participating players, unload the site, or restart the server and the attack ends without a loss. The raid cannot restart until at least one game day after the warning. If terrain prevents a complete wave, the same rule applies.
 
-## Start a frontier project
+### Start a frontier project
 
 Open the Regional Atlas and press **B** for a north-up construction plan. Look for untamed land within 768 blocks of an active chartered town and at least 224 blocks from other registered outposts. Foreign property, protected land, contested ground and hostile territory cannot host a new project. The game checks a seven-by-seven footprint in the Overworld. The world can hold up to 128 outposts.
 
 On a level site, set one stone-brick block into the ground at the center. Plant any standing banner on top of it. With a survival character, crouch and use a stick in your main hand on the banner. Leave your other hand empty. The inspection screen names the linked town if registration succeeds. Otherwise it describes the site problem. Register before building. Adding roads or expanding a nearby settlement can change which land qualifies.
 
-## Build and inspect
+### Build and inspect
 
 The banner block is the reference height. The inspection screen shows the last survey. Hover over tiles for instructions. Green means that a block passed the inspection. Crouch and use the stick again for a fresh check.
 
@@ -97,7 +113,7 @@ The banner block is the reference height. The inspection screen shows the last s
 
 There are 49 core checks including the banner and its base as one check. The three supply checks are separate. Construction does not move blocks, charge inventory, read container contents or generate a building. Anyone who can build there can contribute.
 
-## What changes on the map
+### What changes on the map
 
 - Unfinished sites show as projects and grant no protection. Right-click their Atlas symbols to track them or look in Quest Journal → Events. The three closest unpinned projects can appear alongside pinned sites. Construction does not consume a regular quest slot.
 - A completed fort has a nominal 96-block protection radius. The upgraded supply post reaches 144 blocks. A watchtower adds 24 blocks to either radius. Terrain shapes the edges. A direct patrol corridor reaches 24 blocks either side of the line to the original sponsoring town. This does not pave a physical road or spawn free guards. Dens, hostile sites and siege losses retain their existing priority.
@@ -105,7 +121,7 @@ There are 49 core checks including the banner and its base as one check. The thr
 - Removing supplies reduces the radius. Damage to the required perimeter suspends protection and its route until repaired. Breaking the central banner retires the project on the next loaded inspection. The game checks approximately every two seconds while the territory system is active. Unloaded sites retain the last verified state. Reopen the Atlas to refresh its shading.
 - For existing towns, each recognized developed district adds 12 blocks of nominal protection, up to four districts. A completed Watch project adds 24 more. These bonuses are shared by all characters and do not change construction costs.
 
-## Playtest checklist
+### Playtest checklist
 
 - Open an existing world copy. Check your character, guards and original outpost assignments. Confirm that a second builder cannot repeat a purchase from an outdated report.
 - Give the ballista a clear corner and watch it target the commander. Block its line of sight and check that it does not shoot through a wall.
@@ -114,3 +130,4 @@ There are 49 core checks including the banner and its base as one check. The thr
 - Try a full ten-row quest tracker alongside an urgent event. Check turn-ins, character changes and companion orders.
 
 For a bug report, include the installed build, client or server, steps to reproduce and the relevant part of latest.log. Remove private information before posting.
+
