@@ -1,13 +1,12 @@
-# 7.16.3 playtest
+# Fellow Travelers playtest
 
-The installer reproduced the tested full JAR byte for byte on Java 21 starting with an empty cache and downloading all nine dependencies from Modrinth. A local dedicated Fabric server with synthetic players checked 15 backpack variants and 581 item names. It checked whole stacks, splits, merges, locked rows, stale clicks, and custom renames.
+The Java 21 installer rebuilt the release using locally cached dependency files. The 9.7 Preview 17 updater also staged a byte-identical JAR from local copies of the new feed and payload. These checks did not exercise a clean online installation or live gameplay.
 
 ## Please check in game
 
-1. Equip a backpack, place supplies in its last row, and use a crafting table and a furnace. Check that splitting, merging and reopening preserve the correct counts.
-2. Press the inventory key with an empty cursor. Check camera recovery and the Embercrest backpack, armor and accessory slots.
-3. Try a locked chest and confirm that the loot window opens only after the lock clears. Check shared loot with another player.
-4. Verify material labels on new, renamed and existing equipment. Check Featherfall effects and audio with another player.
-5. Try a fresh world first. Use a backup copy for any save upgrade test.
+1. Use an empty main hand at a lit Overworld campfire with a survival character. Verify that standing opens traveler dialogue and crouching preserves the Hearth interaction.
+2. Choose an answer, check Guestbook, then disconnect and reconnect. Try a second character and check that choices stay separate.
+3. Return when the same traveler appears again. Verify the outcome matches your answer and that Reunion awards one guild credit only once.
+4. Check that a caravan route, companions and campfire trophies survive an update and restart.
 
-Client interactions, Windows launcher behavior, authenticated multiplayer, shader rendering, and older save upgrades still need playtesting.
+Report your previous and current versions, operating system, Java version and steps to reproduce. For updater errors, include the relevant lines from logs/latest.log after removing personal information.
