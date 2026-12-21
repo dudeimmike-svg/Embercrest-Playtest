@@ -1,7 +1,7 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-echo Embercrest 9.9.1 - Player Test
+echo Embercrest 9.9.2 - Player Test
 where java >nul 2>nul
 if errorlevel 1 (
   echo Install Java 21 and make it available on PATH, then try again.
@@ -11,13 +11,13 @@ if errorlevel 1 (
 java -cp installer/setup.jar Assemble
 set status=%errorlevel%
 if not %status%==0 goto finish
-if not exist "output\embercrest-9.9.1-full.jar" (
-  echo Could not find output\embercrest-9.9.1-full.jar.
+if not exist "output\embercrest-9.9.2-full.jar" (
+  echo Could not find output\embercrest-9.9.2-full.jar.
   set status=1
   goto finish
 )
-echo Install ONLY embercrest-9.9.1-full.jar from output.
-echo Remove older full JARs and separate Embercrest patrol, creature and equipment patches before starting Minecraft.
+echo Install ONLY embercrest-9.9.2-full.jar from output.
+echo Remove older full JARs and separate Embercrest reputation, patrol, creature, gear and equipment patches before starting Minecraft.
 start "" explorer.exe "%CD%\output"
 :finish
 pause

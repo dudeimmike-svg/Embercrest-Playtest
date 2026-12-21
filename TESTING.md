@@ -1,10 +1,21 @@
-# Embercrest 9.9.1 playtest
+# Embercrest 9.9.2 playtest
 
-Use a backup copy of your world and characters. Keep both client and server on the 9.9.1 full release. Remove old standalone Embercrest patrol, creature and equipment patches before launching.
+Use a copy of a backed-up world. Update every client and the server to Minecraft Java 1.21.1, Fabric Loader 0.20.1 and the 9.9.2 full JAR. Remove standalone Embercrest preview and fix JARs. Keep an untouched backup for downgrades.
+
+## Echoes of Reputation
+
+1. Visit two settlements. Open `/reputation`, select a town and press K. Check its rank, known traits and local ties, then compare with the Regional Atlas. Confirm that only visited towns show your score. Remote profiles should be read-only.
+2. Help three different injured residents. Look for Healer on your profile. After the aid cooldown, try Field Clinic, earn two new healing credits and claim the reward once. Reopen the journal and verify that the payout is on cooldown.
+3. In the test world, steal from a recognized supply chest in front of a witness. Check the original listener, report status and watch case. Return the matching supplies. With two staffed trade stops, follow the original rumor and its correction in Roads.
+4. For a fine, surrender near a visible guard. Leave the post and confirm the timer resets. Then serve a complete sentence. The matching fine clears and the original report remains.
+5. Check that the Quiet Door stays closed without local criminal connections. Once admitted, try a trade where the guard can see you, then away from the guard. Only one completed deal is allowed per town per day.
+6. At +40 with a commendation and no watch case, find a willing adult and confirm Lantern welcome. Close the journal to see the ceremony. Verify its record after restarting.
+7. With a second player in the same town, compare discoveries, prices, active work, rewards, watch cases and festival records. Save and reconnect. Each character should keep their own history.
+8. Check the skill references and stat values on legendary, set and mythic items. Compare the item card to the equipped values and report the item name and class for any mismatch.
 
 ## Den patrols and world saves
 
-1. Confirm **embercrest 9.9.1** in the Fabric log. Load a copy of a world that previously crashed, if available.
+1. Confirm **embercrest 9.9.2** in the Fabric log. Load a copy of a world that previously crashed, if available.
 2. Spend several minutes near mature dens with idle hostile mobs. Check local patrols, the threat map, town notices and convoy activity. Save and reopen the world.
 3. If a crash recurs, include the version, exception and first few stack frames. Remove private player information, file paths and world seeds.
 
