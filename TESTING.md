@@ -2,6 +2,12 @@
 
 Use a copy of your world and characters. Both the client and server need Embercrest 9.9.0. Move old equipment preview patches to a folder outside mods before you start the client. The full build includes the equipment changes through Preview 70.
 
+## Patrol crash regression
+
+1. Install 9.9.0 and the separate patrol fix. Check the Fabric log for **embercrest_patrol_fix 1.0.0**. If a world previously crashed, open a backup copy first.
+2. Spend several minutes around a mature den with nearby idle hostile mobs. Check local patrols, the threat map, town notices and convoy activity. Save and reopen the world.
+3. If it crashes again, report whether the log lists the patch and include the exception and first few stack frames. Omit personal details and world seeds.
+
 ## Equipment checks
 
 1. Open the inventory and a loot chest. Hover over armor, a weapon and a ring. Check level requirements, materials, primary stats, gains and losses.
