@@ -1,12 +1,18 @@
-# Embercrest 9.9.0 playtest
+# Embercrest 9.9.1 playtest
 
-Use a copy of your world and characters. Both the client and server need Embercrest 9.9.0. Move old equipment preview patches to a folder outside mods before you start the client. The full build includes the equipment changes through Preview 70.
+Use a backup copy of your world and characters. Keep both client and server on the 9.9.1 full release. Remove old standalone Embercrest patrol, creature and equipment patches before launching.
 
-## Patrol crash regression
+## Den patrols and world saves
 
-1. Install 9.9.0 and the separate patrol fix. Check the Fabric log for **embercrest_patrol_fix 1.0.0**. If a world previously crashed, open a backup copy first.
-2. Spend several minutes around a mature den with nearby idle hostile mobs. Check local patrols, the threat map, town notices and convoy activity. Save and reopen the world.
-3. If it crashes again, report whether the log lists the patch and include the exception and first few stack frames. Omit personal details and world seeds.
+1. Confirm **embercrest 9.9.1** in the Fabric log. Load a copy of a world that previously crashed, if available.
+2. Spend several minutes near mature dens with idle hostile mobs. Check local patrols, the threat map, town notices and convoy activity. Save and reopen the world.
+3. If a crash recurs, include the version, exception and first few stack frames. Remove private player information, file paths and world seeds.
+
+## Creatures and World Behemoths
+
+1. Watch several ground, flying and swimming creatures approach and attack. Check movement over slopes and near shorelines. Compare their hit feedback to their attack animations.
+2. Try **Full**, **Reduced** and **Still** in **/ecmotion**. Cross the 24-block detail boundary in both directions. Watch for sudden pose changes or flickering.
+3. During a World Behemoth encounter, check the ground warning and the attack animation together. Note the boss, terrain and any active shaders when reporting issues.
 
 ## Equipment checks
 
