@@ -1,17 +1,21 @@
-# Embercrest 9.10.1 Full · Age of Mastery
+# Embercrest 9.10.3 Full · Age of Mastery
 
 **[Download the playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip)** · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-**Mastery is now active on every character.** Press **I** for your skill trees and **L** for the field journal. Inside the menu, use **J** to switch between them. Older skill menus and casts now lead to Mastery. There is one five-slot skill bar. No separate shortcut or preview mod is needed.
+## What's new in 9.10.3
 
-This release includes 104 skills across eight classes. Your Mastery builds, ranks, discoveries and boons carry over, even when Arts was previously off. Old class ranks stay in your save and do not convert into Mastery points. You can continue with your current character.
+All 104 Mastery skills and the 28 hybrid finishers now use the weapon in your main hand. Physical attacks and bleeds use **Physical** damage. Elemental and spell hits use **Magic** damage. Power-based heals and wards follow the skill’s primary damage type. A missing stat adds zero, so you keep your normal base power when unarmed.
 
-## Update from 9.10.0 or 9.9.2
+Each hit adds **10% of the midpoint** of its matching damage range to base power before other modifiers. For example, with 40 Physical and 20 Magic, Venom Fan adds 4 base power to the knife hit and 2 to each poison tick. Switching weapons affects your next cast. Press **I** and hover over the weapon line, or use `/arts scaling` to see your values.
+
+This update also includes the 9.10.2 fix for the brief cooldown flash on ready skills. Your Mastery builds, ranks, discoveries and boons carry over. Press **I** for your skills and **L** for the journal. Use **J** to switch between them inside the menu.
+
+## Update from 9.9.2 or an earlier 9.10 build
 
 1. Stop Minecraft and the server. Back up the entire world and characters, including the reputation and mastery saves. Use **Minecraft Java 1.21.1**, **Java 21** and **Fabric Loader 0.20.1 or later**.
 2. Move any separate **Age of Mastery preview** or **Mastery Key** JAR out of `mods`. Remove standalone Embercrest Reputation, Gear Fix, Legendary Fix, Patrol Fix, Mob Patch and older equipment or creature preview JARs. Keep the existing Full JAR in place for the updater. Leave world files untouched.
-3. Start Minecraft. From the title screen, choose **Update Mod**, look for **9.10.1** and follow the restart instructions. Wait for the update before opening your world. If you cannot reach the title screen, use the ZIP installer below.
-4. Keep one Embercrest Full JAR per profile. Use the same build on every client and the server. Run `/arts status` to check the installed release and save state. Look for **Fabric mod 9.10.1** and five available display channels. The embedded Mastery module still reports 0.9.10 Full.
+3. Start Minecraft. From the title screen, choose **Update Mod**, look for **9.10.3** and follow the restart instructions. Wait for the update before opening your world. If you cannot reach the title screen, use the ZIP installer below.
+4. Keep one Embercrest Full JAR per profile. Use the same build on every client and the server. Run `/arts status` to check the installed release and save state. Look for **Fabric mod 9.10.3** and five available display channels. The embedded Mastery module still reports 0.9.10 Full.
 
 **Server owners** can install the same Full JAR manually or configure the optional [startup updater](server/README.md). The helper belongs in the server root. Keep it outside `mods`. It cannot update player computers.
 
@@ -19,7 +23,7 @@ This release includes 104 skills across eight classes. Your Mastery builds, rank
 
 1. Extract the [playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) to a new folder. Keep the installer, manifest and payload together. A fresh install needs internet access for dependency downloads.
 2. Run **Install.cmd** on Windows or **sh install.sh** on macOS or Linux. Wait for the installer to verify the final file against the [checksum](CHECKSUM.txt).
-3. Close the game. Put **output/embercrest-9.10.1-full.jar** in `mods`. Move older Embercrest JARs and separate patches out of that folder. Fabric API, Hands-On Vanilla and Diegesis are bundled. Avoid duplicate copies. Retain external dependencies, including [Mebahel’s Draugr 3.0.27](https://cdn.modrinth.com/data/JGgAstX9/versions/BRP4e1x2/mebahel-creatures-draugr-3.0.27-fabric-1.21.1.jar) if your profile uses it. Distant Horizons is optional.
+3. Close the game. Put **output/embercrest-9.10.3-full.jar** in `mods`. Move older Embercrest JARs and separate patches out of that folder. Fabric API, Hands-On Vanilla and Diegesis are bundled. Avoid duplicate copies. Retain external dependencies, including [Mebahel’s Draugr 3.0.27](https://cdn.modrinth.com/data/JGgAstX9/versions/BRP4e1x2/mebahel-creatures-draugr-3.0.27-fabric-1.21.1.jar) if your profile uses it. Distant Horizons is optional.
 4. Open **Guide.html** from the extracted folder for save recovery instructions or to check the output JAR offline. The guide checks the file contents and works even if the JAR has been renamed.
 
 ## Start playing

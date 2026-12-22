@@ -1,6 +1,6 @@
 # Server owner · Check for updates before Fabric loads
 
-**Optional for Fabric servers running Embercrest Full.** On restart, the helper can bring a compatible 9.9.2 or 9.10.0 installation up to 9.10.1 before Fabric loads, then check for newer stable builds on later starts. Install the same version on the clients. Both startup methods passed local checks. Availability on a particular BisectHosting plan still needs confirmation.
+**Optional for Fabric servers running Embercrest Full.** On restart, the helper can bring a compatible 9.9.2, 9.10.0, 9.10.1 or 9.10.2 installation up to 9.10.3 before Fabric loads, then check for newer stable builds on later starts. Install the same version on the clients. Both startup methods passed local checks. Availability on a particular BisectHosting plan still needs confirmation.
 
 [Download the server helper](https://raw.githubusercontent.com/dudeimmike-svg/Embercrest-Playtest/main/server/embercrest-start.jar) · [Helper checksum](https://github.com/dudeimmike-svg/Embercrest-Playtest/blob/main/server/CHECKSUM.txt)
 
@@ -8,7 +8,7 @@ The helper trusts the stable Full builds published in [Embercrest-Playtest](http
 
 ## One-time setup
 
-1. Check that the server already runs Minecraft Java 1.21.1, Java 21 and Fabric Loader 0.20.1 or later with **one** active Embercrest Full 9.9.2, 9.10.0 or 9.10.1. Remove duplicate standalone Embercrest patches. Keep other required mods. Allow at least 1.6 GiB free for staging and backup. The helper needs outbound HTTPS access to raw.githubusercontent.com.
+1. Check that the server already runs Minecraft Java 1.21.1, Java 21 and Fabric Loader 0.20.1 or later with **one** active Embercrest Full 9.9.2 or 9.10.0 through 9.10.3. Remove duplicate standalone Embercrest patches. Keep other required mods. Allow at least 1.6 GiB free for staging and backup. The helper needs outbound HTTPS access to raw.githubusercontent.com.
 2. Stop the server in [BisectHosting Starbase](https://games.bisecthosting.com/). Create a full backup and wait for it to finish. Keep regular backups of your world and characters. Record your original startup settings.
 3. Open **Files**. Upload **server/embercrest-start.jar** to the top level beside server.properties. Leave the filename unchanged. Keep the original Fabric launcher, vanilla server JAR, libraries and mods in place.
 4. Pick **one** method under **Settings → Startup**. BisectHosting exposes different fields on different configurations. Do not reinstall the modloader or reset the instance.
