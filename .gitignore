@@ -8,3 +8,4 @@
 .DS_Store
 Thumbs.db
 !/hotfixes/9.9.0/Embercrest-9.9.0-Patrol-Fix.jar
+!/server/embercrest-start.jar

@@ -1,11 +1,11 @@
-# Embercrest 0.9.10 Full playtest
+# Embercrest 9.10.1 Full playtest
 
-Test on a copy of a backed-up world. Use the same 9.10.0 Fabric build on each client and server, with Minecraft Java 1.21.1, Java 21 and Fabric Loader 0.20.1 or later. Remove separate Embercrest patches including Age of Mastery previews.
+Test on a copy of a backed-up world. Use the same 9.10.1 Fabric build on each client and server, with Minecraft Java 1.21.1, Java 21 and Fabric Loader 0.20.1 or later. Remove separate Embercrest patches including Age of Mastery previews.
 
 ## Age of Mastery
 
-1. **Upgrade.** Run `/arts status` before selecting a character. Confirm 0.9.10 Full, Fabric mod 9.10.0 and five display channels. Check your existing character’s level, class, inventory, XP and dungeon rewards.
-2. **Skills.** On a character without an existing build, enable Arts with `/arts on`. Invest a point, save a loadout, try a skill and check the cooldown. Restart normally and verify the same point allocation and equipment.
+1. **Upgrade.** Run `/arts status` before selecting a character. Confirm 0.9.10 Full, Fabric mod 9.10.1 and five display channels. Check your existing character’s level, class, inventory, XP and dungeon rewards.
+2. **Skills.** Test a new character and a returning character who previously had Arts off. Press **I** for Mastery, **L** in the world for the Journal and **J** inside the menu. Learn a skill, equip it in an unlocked slot and verify that the hotbar matches. Check that a locked slot, old shortcut or old command cannot cast an old skill. Invest a point, save a loadout, try a skill and check the cooldown. Restart normally and verify the same point allocation and equipment.
 3. **Travel.** Track a nearby quest item. Remove or collect the nearest match and check the next target. For an End route, check that a working entrance takes priority over an inactive frame. Switch characters and look for a stale marker.
 4. **Villagers.** Put an obstacle on a resident’s route with an open way around it. Watch for a detour. Include a screenshot and coordinates if the villager remains stuck.
 5. **Party.** Invite a second player. Compare scores, change dimensions and respawn. Look for stale scores, armor effects or a skill menu that closes on its own.
@@ -13,6 +13,10 @@ Test on a copy of a backed-up world. Use the same 9.10.0 Fabric build on each cl
 7. **Performance.** Record the number of nearby players, game resolution, shaders, average FPS and any pauses before and during a boss fight.
 
 The automated checks covered controlled server worlds, simulated players and a headless renderer. Live parties, GPU performance, shaders and custom modpacks benefit from player testing. For a bug report, include the build, steps, expected result and observed result. Remove private information from logs.
+
+### Optional server startup check
+
+On a backed-up test server, follow the [setup guide](server/README.md). Check the console for the update before Fabric starts. Verify 9.10.1 with `/arts status`. If you upgraded automatically, confirm that the previous JAR is outside the mods folder. Restart a second time and check that the version stays the same. Confirm that a player on 9.10.1 can join and cast a learned skill.
 
 ## Echoes of Reputation
 
@@ -27,7 +31,7 @@ The automated checks covered controlled server worlds, simulated players and a h
 
 ## Den patrols and world saves
 
-1. Confirm **embercrest 9.10.0** in the Fabric log. Load a copy of a world that previously crashed, if available.
+1. Confirm **embercrest 9.10.1** in the Fabric log. Load a copy of a world that previously crashed, if available.
 2. Spend several minutes near mature dens with idle hostile mobs. Check local patrols, the threat map, town notices and convoy activity. Save and reopen the world.
 3. If a crash recurs, include the version, exception and first few stack frames. Remove private player information, file paths and world seeds.
 
