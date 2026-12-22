@@ -1,6 +1,18 @@
-# Embercrest 9.9.2 playtest
+# Embercrest 0.9.10 Full playtest
 
-Use a copy of a backed-up world. Update every client and the server to Minecraft Java 1.21.1, Fabric Loader 0.20.1 and the 9.9.2 full JAR. Remove standalone Embercrest preview and fix JARs. Keep an untouched backup for downgrades.
+Test on a copy of a backed-up world. Use the same 9.10.0 Fabric build on each client and server, with Minecraft Java 1.21.1, Java 21 and Fabric Loader 0.20.1 or later. Remove separate Embercrest patches including Age of Mastery previews.
+
+## Age of Mastery
+
+1. **Upgrade.** Run `/arts status` before selecting a character. Confirm 0.9.10 Full, Fabric mod 9.10.0 and five display channels. Check your existing character’s level, class, inventory, XP and dungeon rewards.
+2. **Skills.** On a character without an existing build, enable Arts with `/arts on`. Invest a point, save a loadout, try a skill and check the cooldown. Restart normally and verify the same point allocation and equipment.
+3. **Travel.** Track a nearby quest item. Remove or collect the nearest match and check the next target. For an End route, check that a working entrance takes priority over an inactive frame. Switch characters and look for a stale marker.
+4. **Villagers.** Put an obstacle on a resident’s route with an open way around it. Watch for a detour. Include a screenshot and coordinates if the villager remains stuck.
+5. **Party.** Invite a second player. Compare scores, change dimensions and respawn. Look for stale scores, armor effects or a skill menu that closes on its own.
+6. **Dungeon.** Check attack markers against actual hits in each phase. After a clear, verify the reward, party credit and personal time.
+7. **Performance.** Record the number of nearby players, game resolution, shaders, average FPS and any pauses before and during a boss fight.
+
+The automated checks covered controlled server worlds, simulated players and a headless renderer. Live parties, GPU performance, shaders and custom modpacks benefit from player testing. For a bug report, include the build, steps, expected result and observed result. Remove private information from logs.
 
 ## Echoes of Reputation
 
@@ -15,7 +27,7 @@ Use a copy of a backed-up world. Update every client and the server to Minecraft
 
 ## Den patrols and world saves
 
-1. Confirm **embercrest 9.9.2** in the Fabric log. Load a copy of a world that previously crashed, if available.
+1. Confirm **embercrest 9.10.0** in the Fabric log. Load a copy of a world that previously crashed, if available.
 2. Spend several minutes near mature dens with idle hostile mobs. Check local patrols, the threat map, town notices and convoy activity. Save and reopen the world.
 3. If a crash recurs, include the version, exception and first few stack frames. Remove private player information, file paths and world seeds.
 
