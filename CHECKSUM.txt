@@ -1,1 +1,1 @@
-a61f76ec3151ed9e76d89349eaa88a5c93d1c3931012099ad6a914e19c8d6e77  embercrest-9.10.4-full.jar
+0d84ec6ad5bd26f0c42df5c5dbf7d2adc6f1dd1338ae3550de2990b5f93eba93  embercrest-9.12.0-full.jar

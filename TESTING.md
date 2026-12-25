@@ -1,6 +1,15 @@
-# Embercrest 9.10.4 Full playtest
+# Embercrest 9.12.0 Full playtest
 
-Test on a copy of a backed-up world. Use the same 9.10.4 Fabric build on each client and server, with Minecraft Java 1.21.1, Java 21 and Fabric Loader 0.20.1 or later. Remove separate Embercrest patches including Age of Mastery previews.
+## The Living Landscape
+
+1. Check `/embercrest worldgen` on an existing save. Verify your character, active quests, merchant offers and placed blocks after restarting.
+2. In a fresh Compact Trails world with seed 91201, explore Stonewatch around X 222, Z 624. Check nearby half steps, residents and road markers. Look for any black band beyond the horizon.
+3. Open a Mage journal and track the Cinder Comet village lesson. Verify the adult villager label clears the body panel and hotbar.
+4. Try a crossing with a boat and check the regional atlas. Report seed, preset, dimension, coordinates, render distance and graphics mods with terrain issues.
+
+## Regression checks
+
+Test on a copy of a backed-up world. Use the same 9.12.0 Fabric build on each client and server, with Minecraft Java 1.21.1, Java 21 and Fabric Loader 0.20.1 or later. Remove separate Embercrest patches including Age of Mastery previews.
 
 ## Neutral targeting and mob health
 
@@ -13,13 +22,13 @@ Test on a copy of a backed-up world. Use the same 9.10.4 Fabric build on each cl
 ## Weapon scaling and the skill bar
 
 1. With a ready skill, stand still for 30 seconds and switch weapons. The skill should stay ready without a brief cooldown flash. Cast it, check that the real cooldown counts down, then leave it idle.
-2. Compare `/arts scaling` with the weapon line in **I**. Look for 10% of the midpoint of the matching main-hand damage range. Try an empty hand and an offhand-only weapon.
-3. Use `/arts dummy` and compare the same skill with the same ranks and buffs. Check Faultbreaker with a physical weapon and Emberbolt with a magic weapon. Compare damage breakdowns to account for gear bonuses.
+2. Compare `/embercrest scaling` with the weapon line in **I**. Look for 10% of the midpoint of the matching main-hand damage range. Try an empty hand and an offhand-only weapon.
+3. Use `/embercrest dummy` and compare the same skill with the same ranks and buffs. Check Faultbreaker with a physical weapon and Emberbolt with a magic weapon. Compare damage breakdowns to account for gear bonuses.
 4. Cast Venom Fan and change weapons while the poison ticks. Check that the knife uses Physical and the poison uses Magic from the original weapon. The next cast should use the new weapon.
 
 ## Age of Mastery
 
-1. **Upgrade.** Run `/arts status` before selecting a character. Confirm 0.9.10 Full, Fabric mod 9.10.4 and five display channels. Check your existing character’s level, class, inventory, XP and dungeon rewards.
+1. **Upgrade.** Run `/embercrest status` before selecting a character. Confirm 0.9.10 Full, Fabric mod 9.12.0 and five display channels. Check your existing character’s level, class, inventory, XP and dungeon rewards.
 2. **Skills.** Test a new character and a returning character who previously had Arts off. Press **I** for Mastery, **L** in the world for the Journal and **J** inside the menu. Learn a skill, equip it in an unlocked slot and verify that the hotbar matches. Check that a locked slot, old shortcut or old command cannot cast an old skill. Invest a point, save a loadout, try a skill and check the cooldown. Restart normally and verify the same point allocation and equipment.
 3. **Travel.** Track a nearby quest item. Remove or collect the nearest match and check the next target. For an End route, check that a working entrance takes priority over an inactive frame. Switch characters and look for a stale marker.
 4. **Villagers.** Put an obstacle on a resident’s route with an open way around it. Watch for a detour. Include a screenshot and coordinates if the villager remains stuck.
@@ -31,7 +40,7 @@ The automated checks covered controlled server worlds, simulated players and a h
 
 ### Optional server startup check
 
-On a backed-up test server, follow the [setup guide](server/README.md). Check the console for the update before Fabric starts. Verify 9.10.4 with `/arts status`. If you upgraded automatically, confirm that the previous JAR is outside the mods folder. Restart a second time and check that the version stays the same. Confirm that a player on 9.10.4 can join and cast a learned skill.
+On a backed-up test server, follow the [setup guide](server/README.md). Check the console for the update before Fabric starts. Verify 9.12.0 with `/embercrest status`. If you upgraded automatically, confirm that the previous JAR is outside the mods folder. Restart a second time and check that the version stays the same. Confirm that a player on 9.12.0 can join and cast a learned skill.
 
 ## Echoes of Reputation
 
@@ -46,7 +55,7 @@ On a backed-up test server, follow the [setup guide](server/README.md). Check th
 
 ## Den patrols and world saves
 
-1. Confirm **embercrest 9.10.4** in the Fabric log. Load a copy of a world that previously crashed, if available.
+1. Confirm **embercrest 9.12.0** in the Fabric log. Load a copy of a world that previously crashed, if available.
 2. Spend several minutes near mature dens with idle hostile mobs. Check local patrols, the threat map, town notices and convoy activity. Save and reopen the world.
 3. If a crash recurs, include the version, exception and first few stack frames. Remove private player information, file paths and world seeds.
 

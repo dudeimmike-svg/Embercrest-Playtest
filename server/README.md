@@ -1,6 +1,6 @@
 # Server owner · Check for updates before Fabric loads
 
-**Optional for Fabric servers running Embercrest Full.** On restart, the helper can bring a compatible 9.9.2, 9.10.0, 9.10.1, 9.10.2 or 9.10.3 installation up to 9.10.4 before Fabric loads, then check for newer stable builds on later starts. Install the same version on the clients. Both startup methods passed local checks. Availability on a particular BisectHosting plan still needs confirmation.
+**Optional for Fabric servers running Embercrest Full.** On restart, the helper can bring a compatible 9.9.2, 9.10.0, 9.10.1, 9.10.2, 9.10.3 or 9.10.4 installation up to 9.12.0 before Fabric loads, then check for newer stable builds on later starts. Install the same version on the clients. Both startup methods passed local checks. Availability on a particular BisectHosting plan still needs confirmation.
 
 [Download the server helper](https://raw.githubusercontent.com/dudeimmike-svg/Embercrest-Playtest/main/server/embercrest-start.jar) · [Helper checksum](https://github.com/dudeimmike-svg/Embercrest-Playtest/blob/main/server/CHECKSUM.txt)
 
@@ -8,7 +8,7 @@ The helper trusts the stable Full builds published in [Embercrest-Playtest](http
 
 ## One-time setup
 
-1. Check that the server already runs Minecraft Java 1.21.1, Java 21 and Fabric Loader 0.20.1 or later with **one** active Embercrest Full 9.9.2 or 9.10.0 through 9.10.4. Remove duplicate standalone Embercrest patches. Keep other required mods. Allow at least 1.6 GiB free for staging and backup. The helper needs outbound HTTPS access to raw.githubusercontent.com.
+1. Check that the server already runs Minecraft Java 1.21.1, Java 21 and Fabric Loader 0.20.1 or later with **one** active Embercrest Full 9.9.2 or 9.10.0 through 9.12.0. Remove duplicate standalone Embercrest patches. Keep other required mods. Allow at least 1.6 GiB free for staging and backup. The helper needs outbound HTTPS access to raw.githubusercontent.com.
 2. Stop the server in [BisectHosting Starbase](https://games.bisecthosting.com/). Create a full backup and wait for it to finish. Keep regular backups of your world and characters. Record your original startup settings.
 3. Open **Files**. Upload **server/embercrest-start.jar** to the top level beside server.properties. Leave the filename unchanged. Keep the original Fabric launcher, vanilla server JAR, libraries and mods in place.
 4. Pick **one** method under **Settings → Startup**. BisectHosting exposes different fields on different configurations. Do not reinstall the modloader or reset the instance.
@@ -21,11 +21,11 @@ The helper trusts the stable Full builds published in [Embercrest-Playtest](http
 
 On the first 9.10.4 start, a 9.10.3 world using `regional.health_per_level=0.044` moves to `0.06`. Custom rates stay in place. If you prefer the old rate, stop the server after the upgrade and set `regional.health_per_level=0.044` in the world's `embercrest_difficulty.properties`. Keep `regional.scaling_revision=3`, save the file and restart. The change affects levelled mobs. Separate fixed encounter health budgets, damage and XP keep their existing rules.
 
-If you installed a pre-release copy of 9.10.4, compare the active Full JAR with the [release checksum](../CHECKSUM.txt). For a mismatch, stop the server, back up your world and manually replace the JAR with the published version. The helper skips same-version updates.
+If you installed a release candidate of 9.12.0, compare the active Full JAR with the [release checksum](../CHECKSUM.txt). For a mismatch, stop the server, back up your world and manually replace the JAR with the published version. The helper skips same-version updates.
 
 ## How it behaves
 
-On each start the helper reads the installed mod's internal Fabric version. If the server is current, it only requests CHECKSUM.txt. For an upgrade it downloads the manifest and binary parts, reuses checksum-verified bundled dependencies, verifies the assembled JAR and its runtime requirements, then replaces the active file atomically before Fabric starts. **The original filename stays the same** even when the version changes. Check the console or `/arts status` for the running version.
+On each start the helper reads the installed mod's internal Fabric version. If the server is current, it only requests CHECKSUM.txt. For an upgrade it downloads the manifest and binary parts, reuses checksum-verified bundled dependencies, verifies the assembled JAR and its runtime requirements, then replaces the active file atomically before Fabric starts. **The original filename stays the same** even when the version changes. Check the console or `/embercrest status` for the running version.
 
 The 9.10.0 checksum is pinned in the helper. Later Full builds trust the checksum on the same GitHub feed. A dependency change, runtime mismatch, duplicate patch, unavailable feed, timeout or integrity failure skips the update. Keep the installed mod up to date manually if updates are repeatedly skipped. The network time budget is two minutes. Your host may impose a shorter startup limit.
 
