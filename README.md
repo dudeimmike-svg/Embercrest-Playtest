@@ -1,6 +1,10 @@
-# Embercrest 9.12.0 Full · The Living Landscape
+# Embercrest 9.12.1 Full · The Living Landscape
 
 **[Download the playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip)** · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
+
+## Realms in 9.12.1
+
+Create a fresh **Balanced Wide Realms** world to see larger connected land areas, graded streets and regional town interiors. Use the Regional Atlas to inspect relief on explored land. Existing saves keep their original generator. Previously generated terrain and houses stay in place. Back up the complete world before updating clients and server together.
 
 ## The Living Landscape
 
@@ -13,12 +17,12 @@ Explore connected biomes, smoother paths and regional settlements. Take a boat a
 
 Open **Wiki.html** from the extracted ZIP to search skills, travel, materials and settlements offline.
 
-## Upgrade from 9.10.4 or earlier
+## Upgrade from 9.12.0 or earlier
 
 1. Stop Minecraft and the server. Back up the entire world and characters, including the reputation and mastery saves. Use **Minecraft Java 1.21.1**, **Java 21** and **Fabric Loader 0.20.1 or later**.
 2. Move any separate **Age of Mastery preview** or **Mastery Key** JAR out of `mods`. Remove standalone Embercrest Reputation, Gear Fix, Legendary Fix, Patrol Fix, Mob Patch and older equipment or creature preview JARs. Keep the existing Full JAR in place for the updater. Leave world files untouched.
-3. Start Minecraft. From the title screen, choose **Update Mod**, look for **9.12.0** and follow the restart instructions. Wait for the update before opening your world. If you cannot reach the title screen, use the ZIP installer below.
-4. Keep one Embercrest Full JAR per profile. Use the same build on every client and the server. Run `/embercrest status` to check the installed release and save state. Look for **Fabric mod 9.12.0** and five available display channels. The embedded Mastery module still reports 0.9.10 Full.
+3. Start Minecraft. From the title screen, choose **Update Mod**, look for **9.12.1** and follow the restart instructions. Wait for the update before opening your world. If you cannot reach the title screen, use the ZIP installer below.
+4. Keep one Embercrest Full JAR per profile. Use the same build on every client and the server. Run `/embercrest status` to check the installed release and save state. Look for **Fabric mod 9.12.1** and five available display channels. The embedded Mastery module still reports 0.9.10 Full.
 
 **Server owners** can install the same Full JAR manually or configure the optional [startup updater](server/README.md). The helper belongs in the server root. Keep it outside `mods`. It cannot update player computers.
 
@@ -26,7 +30,7 @@ Open **Wiki.html** from the extracted ZIP to search skills, travel, materials an
 
 1. Extract the [playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) to a new folder. Keep the installer, manifest and payload together. A fresh install needs internet access for dependency downloads.
 2. Run **Install.cmd** on Windows or **sh install.sh** on macOS or Linux. Wait for the installer to verify the final file against the [checksum](CHECKSUM.txt).
-3. Close the game. Put **output/embercrest-9.12.0-full.jar** in `mods`. Move older Embercrest JARs and separate patches out of that folder. Fabric API, Hands-On Vanilla and Diegesis are bundled. Avoid duplicate copies. Retain external dependencies, including [Mebahel’s Draugr 3.0.27](https://cdn.modrinth.com/data/JGgAstX9/versions/BRP4e1x2/mebahel-creatures-draugr-3.0.27-fabric-1.21.1.jar) if your profile uses it. Distant Horizons is optional.
+3. Close the game. Put **output/embercrest-9.12.1-full.jar** in `mods`. Move older Embercrest JARs and separate patches out of that folder. Fabric API, Hands-On Vanilla and Diegesis are bundled. Avoid duplicate copies. Retain external dependencies, including [Mebahel’s Draugr 3.0.27](https://cdn.modrinth.com/data/JGgAstX9/versions/BRP4e1x2/mebahel-creatures-draugr-3.0.27-fabric-1.21.1.jar) if your profile uses it. Distant Horizons is optional.
 4. Open **Guide.html** from the extracted folder for save recovery instructions or to check the output JAR offline. The guide checks the file contents and works even if the JAR has been renamed.
 
 ## Start playing

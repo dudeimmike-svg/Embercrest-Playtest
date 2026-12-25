@@ -3,10 +3,12 @@
 *{box-sizing:border-box}html{background:#131d1d;color:#e3e2d4;font:16px/1.65 system-ui;scroll-padding-top:22px}body{margin:auto;max-width:1300px;display:grid;grid-template-columns:290px minmax(0,1fr)}aside{position:sticky;top:0;height:100vh;padding:26px 18px;background:#1a2929;display:flex;flex-direction:column;border-right:1px solid #455450}strong,h2{color:#fff2d4}b{font:31px Georgia;color:#ffc988}small,summary{font:600 11px/1.8 system-ui;letter-spacing:.14em;text-transform:uppercase;color:#9bcabe}input{font:inherit;background:#0f1c1d;border:1px solid #617269;color:white;min-width:0;padding:10px;margin:20px 0 4px;border-radius:6px}output{font-size:12px;color:#c2c8bd;margin-bottom:12px}nav{overflow:auto;scrollbar-width:thin}nav a{display:block;text-decoration:none;color:#d5d8cc;padding:6px 9px;font-size:14px;border-radius:4px}nav a:hover,nav .active{background:#31423e;color:#ffcd90}a{color:#9de1d1;text-underline-offset:3px}main{padding:42px 5vw;min-width:0;overflow-wrap:anywhere}h1,h2,h3{font:normal 35px/1.15 Georgia}h1{font-size:clamp(32px,4.5vw,64px);margin:10px 0 20px;color:#ffdda5}h2{border-top:1px solid #41504a;margin:46px 0 18px;padding-top:22px}h3{font-size:26px;color:#f4c98d;margin-top:32px}code{font:14px monospace;color:#ffd49d;background:#2c3430;padding:2px 5px;border-radius:4px}li{margin:8px 0}table{display:block;overflow:auto;max-width:100%;border-collapse:collapse;font-size:14px}th,td{padding:9px 11px;text-align:left;border-bottom:1px solid #455450;min-width:100px}th{background:#2a403d;color:#ffe0ab}tr:nth-child(even){background:#182625}section{display:flex;flex-wrap:wrap;gap:8px}section a{background:#233835;padding:7px 12px;border-radius:5px;text-decoration:none}h2:target,h3:target{color:#ffac58}footer{text-align:right;margin-top:50px}
 @media(max-width:760px){body{display:block}aside{position:relative;height:auto;padding:18px}nav{max-height:160px}main{padding:24px 5vw}input{margin-top:10px}h2{font-size:29px}h3{font-size:23px}}
 </style>
-<aside id=top><b>Embercrest</b><small>Player wiki &nbsp; / &nbsp; 9.12.0</small><input type=search placeholder="Search skills, towns, items…" aria-label="Search player wiki"><output aria-live=polite></output><nav aria-label="Topics"></nav></aside>
+<aside id=top><b>Embercrest</b><small>Player wiki &nbsp; / &nbsp; 9.12.1</small><input type=search placeholder="Search skills, towns, items…" aria-label="Search player wiki"><output aria-live=polite></output><nav aria-label="Topics"></nav></aside>
 <main><small>Field guide &nbsp; • &nbsp; Minecraft Java 1.21.1</small><h1>The Living Landscape</h1><section><a href="#class-index">Classes</a><a href="#continental-atlas">Atlas</a><a href="#regional-trade">Trade</a><a href="#dungeon-bosses">Bosses</a><a href="#installation-requirements">Install</a></section>
 <h2 id="start-here">Start here</h2>
 <p>Choose a character and press <strong>I</strong> to open Mastery. Look up a skill by name or use the <a href="#class-index">class index</a> to compare all eight classes.</p>
+<h3 id="what-changed-in-9121">What changed in 9.12.1</h3>
+<p>For new worlds choose <strong>Embercrest • Balanced Wide Realms</strong> for larger areas of continuous land. Realms towns use regional materials, furnished houses and connected lanes where the ground permits. Open <code>/embercrest atlas</code> to inspect relief on explored land. A server restart keeps the existing world type. Use <code>/embercrest worldgen</code> to check it.</p>
 <h3 id="what-changed-in-9120">What changed in 9.12.0</h3>
 <p>New Trails terrain supports gentler paths, regional trade and ocean crossings. The Overworld horizon now follows the fog color. Quest labels can move clear of the body panel and hotbar. In Mastery, open the journal and press <strong>Q</strong> on a supported lesson to track its objective.</p>
 <h3 id="first-journey">First journey</h3>
@@ -14939,18 +14941,18 @@ Grow four circles, one each second. They bite foes and speed heroes. Move 2 bloc
 <p>Existing worlds keep their recorded generator and explored chunks. A world reset is unnecessary. New Trails presets are available when starting a new world.</p>
 <p>Use Minecraft Java Edition 1.21.1, Java 21 and Fabric Loader 0.20.1 on both sides. This is a mod package for an existing Fabric installation. Minecraft, the Fabric installer and a hosting control panel are separate. The same Full JAR goes in both mods folders. Fabric API is bundled.</p>
 <h2 id="before-upgrading">Before upgrading</h2>
-<p>Stop the server and close the game. Save a complete backup of the instance including worlds, dimensions, configuration, mods and data packs. Keep the old JAR outside the active mods folder. Test the upgrade on a copy first. If you have a restart updater, check that it will not replace 9.12.0 with another build. This package does not change your update feed.</p>
+<p>Stop the server and close the game. Save a complete backup of the instance including worlds, dimensions, configuration, mods and data packs. Keep the old JAR outside the active mods folder. Test the upgrade on a copy first. If you have a restart updater, check that it will not replace 9.12.1 with another build. This package does not change your update feed.</p>
 <h2 id="client">Client</h2>
 <ol type="1">
 <li>Open the game directory for the Fabric profile you actually launch.</li>
-<li>Remove the previous Embercrest Full JAR from its mods folder. Copy in the supplied mods/embercrest-9.12.0-full.jar. Leave unrelated mods in place. Avoid nesting a second mods folder.</li>
+<li>Remove the previous Embercrest Full JAR from its mods folder. Copy in the supplied mods/embercrest-9.12.1-full.jar. Leave unrelated mods in place. Avoid nesting a second mods folder.</li>
 <li>Start the profile. Open a test world and press I for Mastery. Run <code>/embercrest worldgen</code> and verify the generator.</li>
 </ol>
 <h2 id="dedicated-server-and-bisecthosting">Dedicated server and BisectHosting</h2>
 <ol type="1">
 <li>With the server stopped, check the Fabric version and the active world directory under level-name in server.properties.</li>
 <li>Upload the Full JAR into the server mods folder, replacing only the previous Embercrest Full JAR. Keep the original world name, generator, configuration and data packs for an existing save. Leave the wiki and tools outside mods.</li>
-<li>Start the server and check the log for embercrest 9.12.0. Join with the same build. Check inventory, skill slots, an existing quest, a merchant and one built area. Stop normally and restart to confirm persistence.</li>
+<li>Start the server and check the log for embercrest 9.12.1. Join with the same build. Check inventory, skill slots, an existing quest, a merchant and one built area. Stop normally and restart to confirm persistence.</li>
 <li>For a new Wayfarer world only, use a fresh world directory and set <code>level-type=embercrest_mastery:wayfarer_trails</code> before first generation. Single-player users can select Embercrest • Wayfarer Trails. A reset is unnecessary for existing worlds. Half steps appear in newly generated Trails chunks when slopes are enabled.</li>
 </ol>
 <h2 id="rollback">Rollback</h2>
