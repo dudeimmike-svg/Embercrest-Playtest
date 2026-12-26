@@ -1,6 +1,15 @@
 # Embercrest 9.12.1 Full · The Living Landscape
 
-**[Download the playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip)** · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
+**[Download the Java installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
+
+## Install with one JAR
+
+1. Install [Java 21](https://adoptium.net/temurin/releases/?version=21) and [Fabric Loader](https://fabricmc.net/use/installer/) for **Minecraft Java 1.21.1**. Use Loader 0.20.1 or newer. Launch that Fabric profile once, then close Minecraft. Back up existing worlds.
+2. Save [Embercrest-9.12.1-Installer.jar](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar) in Downloads. Double-click it or choose **Open with** and select Java 21. Keep this installer outside your mods folder.
+3. Check the selected **mods** folder. For a custom launcher, browse to that instance’s mods folder. Click **Install Embercrest**. Allow internet access and about 1.2 GB of disk space for the game and cached downloads.
+4. Wait for the verified message. Setup places `embercrest-9.12.1-full.jar` in that folder. Move earlier Embercrest JARs and duplicate patches out before launching Fabric. Fabric API is included. Distant Horizons is optional.
+
+The installer downloads verified components from GitHub and Modrinth. It keeps a cache in `.embercrest/installer/9.12.1` under your home folder for retries. You can remove that cache once installation succeeds. If setup finds a different file with the same output name, it stops so you can move that file aside. [Installer checksum](installer/INSTALLER-SHA256.txt) · [Game checksum](CHECKSUM.txt)
 
 ## Development preview · 10.0.0 Alpha 9.5
 
@@ -34,7 +43,7 @@ Open **Wiki.html** from the extracted ZIP to search skills, travel, materials an
 
 **Server owners** can install the same Full JAR manually or configure the optional [startup updater](server/README.md). The helper belongs in the server root. Keep it outside `mods`. It cannot update player computers.
 
-## Install from the ZIP
+## Alternative installation from the ZIP
 
 1. Extract the [playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) to a new folder. Keep the installer, manifest and payload together. A fresh install needs internet access for dependency downloads.
 2. Run **Install.cmd** on Windows or **sh install.sh** on macOS or Linux. Wait for the installer to verify the final file against the [checksum](CHECKSUM.txt).
