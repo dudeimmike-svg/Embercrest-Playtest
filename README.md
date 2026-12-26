@@ -1,8 +1,10 @@
 # Embercrest 9.12.1 Full · The Living Landscape
 
-**[Download the Java installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
+**[Stable 9.12.1 installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-## Install with one JAR
+**[Download Alpha 9.5 separately](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-10.0.0-alpha.9.5-Installer.jar)** · [Alpha instructions and checksums](alpha/README.md)
+
+## Install stable 9.12.1 with one JAR
 
 1. Install [Java 21](https://adoptium.net/temurin/releases/?version=21) and [Fabric Loader](https://fabricmc.net/use/installer/) for **Minecraft Java 1.21.1**. Use Loader 0.20.1 or newer. Launch that Fabric profile once, then close Minecraft. Back up existing worlds.
 2. Save [Embercrest-9.12.1-Installer.jar](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar) in Downloads. Double-click it or choose **Open with** and select Java 21. Keep this installer outside your mods folder.
@@ -11,13 +13,13 @@
 
 The installer downloads verified components from GitHub and Modrinth. It keeps a cache in `.embercrest/installer/9.12.1` under your home folder for retries. You can remove that cache once installation succeeds. If setup finds a different file with the same output name, it stops so you can move that file aside. [Installer checksum](installer/INSTALLER-SHA256.txt) · [Game checksum](CHECKSUM.txt)
 
-## Development preview · 10.0.0 Alpha 9.5
+## Optional public playtest · 10.0.0 Alpha 9.5
 
-**The public playtest is still 9.12.1.** Keep using the installer above. Alpha 9.5 is in private testing and requires no action from players.
+**Stable stays on 9.12.1.** For the experimental build, use the [Alpha installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-10.0.0-alpha.9.5-Installer.jar) with an empty mods folder in a separate Fabric 1.21.1 profile. Create a fresh test world. Keep your regular saves and stable mods separate. Dynamic Trees is bundled. [Read the Alpha instructions](alpha/README.md) before playing.
 
 In a crowded fight, you should be able to read a villager’s name, see an enemy’s health and follow a quest marker without losing track of your skill cooldown. We adjusted how close-up villager names scale and where the HUD places those messages. Two local players tested the layout at 1080p, 1440p, ultrawide and 4K.
 
-We’re still checking long names, subtitles and busy scenes. If you see overlapping text in 9.12.1, please [report it](https://github.com/dudeimmike-svg/Embercrest-Playtest/issues/new/choose) with a screenshot, your resolution and GUI scale.
+We’re still checking long names, subtitles and busy scenes. If you see overlapping text in either build, please [report it](https://github.com/dudeimmike-svg/Embercrest-Playtest/issues/new/choose) with your game version, a screenshot, your resolution and GUI scale.
 
 ## Realms in 9.12.1
 
