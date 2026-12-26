@@ -2,6 +2,14 @@
 
 **[Download the playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip)** · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
+## Development preview · 10.0.0 Alpha 9.5
+
+**The public playtest is still 9.12.1.** Keep using the installer above. Alpha 9.5 is in private testing and requires no action from players.
+
+In a crowded fight, you should be able to read a villager’s name, see an enemy’s health and follow a quest marker without losing track of your skill cooldown. We adjusted how close-up villager names scale and where the HUD places those messages. Two local players tested the layout at 1080p, 1440p, ultrawide and 4K.
+
+We’re still checking long names, subtitles and busy scenes. If you see overlapping text in 9.12.1, please [report it](https://github.com/dudeimmike-svg/Embercrest-Playtest/issues/new/choose) with a screenshot, your resolution and GUI scale.
+
 ## Realms in 9.12.1
 
 Create a fresh **Balanced Wide Realms** world to see larger connected land areas, graded streets and regional town interiors. Use the Regional Atlas to inspect relief on explored land. Existing saves keep their original generator. Previously generated terrain and houses stay in place. Back up the complete world before updating clients and server together.
