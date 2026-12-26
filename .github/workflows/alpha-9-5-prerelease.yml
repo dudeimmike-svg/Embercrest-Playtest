@@ -1,0 +1,33 @@
+name: Publish Embercrest Alpha 9.5 full mod
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/alpha-9-5-prerelease.yml']
+permissions:
+  contents: write
+jobs:
+  prerelease:
+    if: github.repository == 'dudeimmike-svg/Embercrest-Playtest' && github.event.before == '4bbcf1acc1d561208cb0450ac49785e97b4693eb18e4bfca2a7493fc590dc13f'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Reproduce the tested game JAR and verify both files
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/dudeimmike-svg/Embercrest-Playtest/main/installer/Embercrest-10.0.0-alpha.9.5-Installer.jar' -o installer.jar
+          echo '5b2858277f24c3ae6719547111860138e5a3942d935236b412641a8bf1e1fd16  installer.jar' | sha256sum -c -
+          "$JAVA_HOME_21_X64/bin/java" -jar installer.jar --install "$PWD/mods"
+          mv mods/embercrest-10.0.0-alpha.9.5-full.jar .
+          echo 'a8f3071c3d313d0281d05eb507800e9f7851c728adfc6f161d78633094afc753  embercrest-10.0.0-alpha.9.5-full.jar' > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+      - name: Publish opt-in prerelease
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v10.0.0-alpha.9.5 embercrest-10.0.0-alpha.9.5-full.jar SHA256SUMS.txt \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title 'Embercrest Ascendant 10.0.0 Alpha 9.5' \
+            --notes 'Download the full JAR under Assets and place it directly in the empty mods folder of a separate Minecraft Java 1.21.1 profile with Java 21 and Fabric Loader 0.20.1. Fabric API and Dynamic Trees are included. Do not run the full mod JAR as an installer or combine it with the stable build. Use a new test world and matching builds for multiplayer. Stable remains on 9.12.1. [Alpha instructions, notices and checksums](https://github.com/dudeimmike-svg/Embercrest-Playtest/tree/main/alpha).'
