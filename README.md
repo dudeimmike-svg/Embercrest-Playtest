@@ -2,7 +2,7 @@
 
 **[Stable 9.12.1 installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-**[Download Alpha 9.5 separately](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-10.0.0-alpha.9.5-Installer.jar)** · [Alpha instructions and checksums](alpha/README.md)
+**[Download Alpha 9.5 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.9.5/embercrest-10.0.0-alpha.9.5-full.jar)** · [Alpha installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-10.0.0-alpha.9.5-Installer.jar) · [Alpha instructions and checksums](alpha/README.md)
 
 ## Install stable 9.12.1 with one JAR
 
@@ -15,7 +15,7 @@ The installer downloads verified components from GitHub and Modrinth. It keeps a
 
 ## Optional public playtest · 10.0.0 Alpha 9.5
 
-**Stable stays on 9.12.1.** For the experimental build, use the [Alpha installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-10.0.0-alpha.9.5-Installer.jar) with an empty mods folder in a separate Fabric 1.21.1 profile. Create a fresh test world. Keep your regular saves and stable mods separate. Dynamic Trees is bundled. [Read the Alpha instructions](alpha/README.md) before playing.
+**Stable stays on 9.12.1.** For the experimental build, place the [Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.9.5/embercrest-10.0.0-alpha.9.5-full.jar) directly in the empty mods folder of a separate Fabric 1.21.1 profile, or run the Alpha installer instead. Choose one method. Create a fresh test world. Keep your regular saves and stable mods separate. Dynamic Trees is bundled. [Read the Alpha instructions](alpha/README.md) before playing.
 
 In a crowded fight, you should be able to read a villager’s name, see an enemy’s health and follow a quest marker without losing track of your skill cooldown. We adjusted how close-up villager names scale and where the HUD places those messages. Two local players tested the layout at 1080p, 1440p, ultrawide and 4K.
 
