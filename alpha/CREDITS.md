@@ -1,5 +1,11 @@
 # Embercrest | Component credits
 
+## Hearthguard typography · Alpha 10.7
+
+[Source Sans 3 Regular](https://github.com/adobe-fonts/source-sans) and [Spectral Semibold](https://github.com/google/fonts/tree/main/ofl/spectral) are included under the SIL Open Font License 1.1. The original license texts are bundled in `assets/embercrest/font/`.
+
+## Historical component inventory · Alpha 9.5
+
 Source build SHA-256 is a8f3071c3d313d0281d05eb507800e9f7851c728adfc6f161d78633094afc753.
 
 These names and license declarations come from the bundled metadata. They describe components. Individual artwork and sound permissions remain unverified. Keep all notices in the original JAR. See the source inventory for exact paths, notice hashes, dependencies and resource hashes.

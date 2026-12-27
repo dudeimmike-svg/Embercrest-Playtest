@@ -1,28 +1,27 @@
-# Embercrest Ascendant · Alpha 10.6
+# Embercrest Ascendant · Alpha 10.7
 
-**[Download the full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.10.6/embercrest-10.0.0-alpha.10.6-full.jar)** · [Checksum](SHA256SUMS.txt) · [Component notices](CREDITS.md) · [Dynamic Trees license](Dynamic-Trees-LICENSE.txt) · [Stable](../README.md)
+[Download the full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.10.7/embercrest-10.0.0-alpha.10.7-full.jar) · [Previous playtest](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/tag/v10.0.0-alpha.10.6)
 
-Known issue in this build — helmets can hide distinctive Kobold and Construct head features.
+## What changed
 
-This opt-in playtest includes work toward Alpha 11. The build version is `10.0.0-alpha.10.6`. Stable remains 9.12.1.
+- **Hearthguard typography.** Source Sans 3 Regular for game text, Spectral Semibold for Embercrest headings. Adjust GUI Scale in Video Settings. The narrow sidebar now says “Journal” when the full label would be cut off.
+- **Kobold and Construct helmets.** Helmets sit higher so horns, ears, muzzles and mechanical eyes stay visible. Try leather, iron and the Embercrest diamond helm in third person and inventory.
+- **Astral Codex.** Explore the constellation map, inspect a star and track a goal.
 
-## What to try
+## Installation
 
-- Open Skills & Mastery. All five skills and twelve branch choices keep their icons on narrow screens. Check the journal, skill ranges, damage previews and keyboard navigation.
-- Visit a town and check the household schedule. In Orra, watch apprentices take over at the mill, forge and quay after the last available workers are lost. Check the time remaining until production resumes.
-- Watch villagers approach a busy meeting place. Compare foot placement on stairs, mining motions, sword swings and underwater visibility in both views.
-- Explore a new world using Cinematic Wide Realms. Try the local builder, property upgrades and villager directions to the mayor.
+Use Java 21, Minecraft Java Edition 1.21.1 and Fabric Loader 0.20.1. Create a separate test profile with its own game directory. Start Fabric once and quit. Put only `embercrest-10.0.0-alpha.10.7-full.jar` in its mods folder. Fabric API and Dynamic Trees are bundled. Fabric Loader is installed separately.
 
-## Play safely
+Already on Alpha 10.6? Select **Update Mod** on the main menu and restart when prompted. For a manual update, close Minecraft and move the old Embercrest JAR outside the mods folder before adding the new one. Keep clients and servers on the same build.
 
-Use Java 21, Minecraft Java 1.21.1 and Fabric Loader 0.20.1 in a **separate game directory**. Start Fabric once and quit. Put only `embercrest-10.0.0-alpha.10.6-full.jar` in that directory’s mods folder. Fabric API and Dynamic Trees are bundled. Fabric Loader is installed separately. The Alpha 9.5 installer is for the older build.
+Use a new test world. Keep backups and your original profile separate. To roll back, use the previous build with its untouched saves. Stable remains 9.12.1.
 
-Create a new test world. Keep existing saves and installations separate. Use the same full JAR for every client and test server. Return to your original profile and untouched saves to roll back.
+World creation and saving can take time. Long multiplayer sessions, large settlements and armor clipping during movement still need player review. [Report issues](https://github.com/dudeimmike-svg/Embercrest-Playtest/issues/new/choose) with steps, screenshots, resolution and GUI scale.
 
-World creation and saving can take a long time. Full-scale settlements, long multiplayer sessions and animation clipping still need player review. [Report issues](https://github.com/dudeimmike-svg/Embercrest-Playtest/issues/new/choose) with your GUI scale, resolution, seed, steps and screenshots.
-
-## Verify the full JAR
+## SHA-256
 
 ```text
-2dfb0d254d2d133d41cca2fc83f6624b5540edbb87cedf6b21335f4b48c19c25  embercrest-10.0.0-alpha.10.6-full.jar
+72602f7f4df1cbb2297eec18d791422f46c17b5e7a510c37d985d1997f851bfd  embercrest-10.0.0-alpha.10.7-full.jar
 ```
+
+[Checksum](SHA256SUMS.txt) · [Component notices](CREDITS.md) · [Dynamic Trees license](Dynamic-Trees-LICENSE.txt) · [Stable](../README.md)
