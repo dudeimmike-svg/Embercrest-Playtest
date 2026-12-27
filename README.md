@@ -2,7 +2,7 @@
 
 **[Stable 9.12.1 installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-**[Download Alpha 9.5 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.9.5/embercrest-10.0.0-alpha.9.5-full.jar)** · [Alpha installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-10.0.0-alpha.9.5-Installer.jar) · [Alpha instructions and checksums](alpha/README.md)
+**[Download Alpha 10.6 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.10.6/embercrest-10.0.0-alpha.10.6-full.jar)** · [Alpha instructions and checksums](alpha/README.md)
 
 ## Install stable 9.12.1 with one JAR
 
@@ -13,11 +13,11 @@
 
 The installer downloads verified components from GitHub and Modrinth. It keeps a cache in `.embercrest/installer/9.12.1` under your home folder for retries. You can remove that cache once installation succeeds. If setup finds a different file with the same output name, it stops so you can move that file aside. [Installer checksum](installer/INSTALLER-SHA256.txt) · [Game checksum](CHECKSUM.txt)
 
-## Optional public playtest · 10.0.0 Alpha 9.5
+## Optional public playtest · 10.0.0 Alpha 10.6
 
-**Stable stays on 9.12.1.** For the experimental build, place the [Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.9.5/embercrest-10.0.0-alpha.9.5-full.jar) directly in the empty mods folder of a separate Fabric 1.21.1 profile, or run the Alpha installer instead. Choose one method. Create a fresh test world. Keep your regular saves and stable mods separate. Dynamic Trees is bundled. [Read the Alpha instructions](alpha/README.md) before playing.
+**Stable stays on 9.12.1.** Install the [Alpha 10.6 full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.10.6/embercrest-10.0.0-alpha.10.6-full.jar) in a separate, empty Fabric 1.21.1 profile. Start a new test world. Keep existing saves separate. Dynamic Trees and Fabric API are bundled. [Read the Alpha instructions](alpha/README.md) before playing.
 
-In a crowded fight, you should be able to read a villager’s name, see an enemy’s health and follow a quest marker without losing track of your skill cooldown. We adjusted how close-up villager names scale and where the HUD places those messages. Two local players tested the layout at 1080p, 1440p, ultrawide and 4K.
+Try the revised Skills & Mastery screen, villager schedules and apprenticeships, queue behavior, foot placement on steps and underwater visibility. Alpha 11 remains in development.
 
 We’re still checking long names, subtitles and busy scenes. If you see overlapping text in either build, please [report it](https://github.com/dudeimmike-svg/Embercrest-Playtest/issues/new/choose) with your game version, a screenshot, your resolution and GUI scale.
 
