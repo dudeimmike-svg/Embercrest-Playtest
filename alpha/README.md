@@ -1,27 +1,30 @@
-# Embercrest Ascendant · Alpha 10.7
+[Download Alpha 12](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.12/embercrest-10.0.0-alpha.12-full.jar) | [Previous playtest](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/tag/v10.0.0-alpha.10.7) | [Component notices](CREDITS.md)
 
-[Download the full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.10.7/embercrest-10.0.0-alpha.10.7-full.jar) · [Previous playtest](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/tag/v10.0.0-alpha.10.6)
+# Embercrest Ascendant | Alpha 12 | Steel and Sorcery
 
-## What changed
+Strike the same enemy with physical and magical attacks in succession. Finish with magic for **Spellbind** or steel for **Runebreak**. Hover an attack in Skills & Mastery to see the follow-up, timing, cost and cooldown.
 
-- **Hearthguard typography.** Source Sans 3 Regular for game text, Spectral Semibold for Embercrest headings. Adjust GUI Scale in Video Settings. The narrow sidebar now says “Journal” when the full label would be cut off.
-- **Kobold and Construct helmets.** Helmets sit higher so horns, ears, muzzles and mechanical eyes stay visible. Try leather, iron and the Embercrest diamond helm in third person and inventory.
-- **Astral Codex.** Explore the constellation map, inspect a star and track a goal.
+| Weapon linked to that skill | Time to follow up | Slow when finishing |
+| --- | ---: | ---: |
+| No link | 3 s | 1.2 s |
+| Legendary (level 20) | 4 s | 1.6 s |
+| Set (level 25) | 4.5 s | 1.8 s |
+| Mythic (level 55) | 5 s | 2 s |
 
-## Installation
+These tiers apply to named weapons linked to the first five skills. Other linked techniques keep their four-second window. The opening attack sets the deadline. The finishing attack determines the slow. Partners have separate openings on the same foe.
 
-Use Java 21, Minecraft Java Edition 1.21.1 and Fabric Loader 0.20.1. Create a separate test profile with its own game directory. Start Fabric once and quit. Put only `embercrest-10.0.0-alpha.10.7-full.jar` in its mods folder. Fabric API and Dynamic Trees are bundled. Fabric Loader is installed separately.
+Also included since Alpha 10.7 are merchant rain shelter, household succession, farming animations, Astral Codex saved goals and one-hour body markers.
 
-Already on Alpha 10.6? Select **Update Mod** on the main menu and restart when prompted. For a manual update, close Minecraft and move the old Embercrest JAR outside the mods folder before adding the new one. Keep clients and servers on the same build.
+## Playtest safely
 
-Use a new test world. Keep backups and your original profile separate. To roll back, use the previous build with its untouched saves. Stable remains 9.12.1.
+Use Java 21, Minecraft Java Edition 1.21.1 and [Fabric Loader](https://fabricmc.net/use/installer/) 0.20.1. Start Fabric once in a separate game directory and quit. Put only `embercrest-10.0.0-alpha.12-full.jar` in its mods folder. Fabric API and Dynamic Trees are included. Keep server and clients on the same version.
 
-World creation and saving can take time. Long multiplayer sessions, large settlements and armor clipping during movement still need player review. [Report issues](https://github.com/dudeimmike-svg/Embercrest-Playtest/issues/new/choose) with steps, screenshots, resolution and GUI scale.
+Back up saves and use a fresh test world. To roll back, reopen the previous profile with its untouched saves. The stable installer stays on 9.12.1.
+
+Please report missed combinations, unclear tooltips, unexpected loot or save issues with the steps, class, weapon, skill sequence, GUI scale and screenshots. Large towns and long multiplayer sessions still need playtesting.
 
 ## SHA-256
 
 ```text
-72602f7f4df1cbb2297eec18d791422f46c17b5e7a510c37d985d1997f851bfd  embercrest-10.0.0-alpha.10.7-full.jar
+2df6f7668fbe6d8a027bc086059673b99cfe498efb9710abca20676d4d5850ac  embercrest-10.0.0-alpha.12-full.jar
 ```
-
-[Checksum](SHA256SUMS.txt) · [Component notices](CREDITS.md) · [Dynamic Trees license](Dynamic-Trees-LICENSE.txt) · [Stable](../README.md)
