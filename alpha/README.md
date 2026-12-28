@@ -1,29 +1,27 @@
-# Embercrest Ascendant | Alpha 14 | United Kingdoms
+# Embercrest Ascendant | Alpha 14.1 | The Killing Blow
 
-[embercrest-10.0.0-alpha.14-full.jar](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.14/embercrest-10.0.0-alpha.14-full.jar)
+[Download the full playtest JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.14.1/embercrest-10.0.0-alpha.14.1-full.jar)
 
-**United Kingdoms** adds a fellowship roster with member roles, leadership transfer and recovery. Open the roster to manage membership, confirm changes and review your group's progress.
+## The Killing Blow
 
-**The Second Life of Steel** gives surplus gear new uses. Open Bag or search for Second Life of Steel. Protect item types, mark unwanted stacks and review the offer before you confirm. Take salvage to a grindstone or smithing table. Trade with local merchants, stock a town or complete equipment commissions. Extract an eligible bonus at an enchanting table, reforge with a spare, display a replica at home or list eligible stacks for other players. Check Claims for auction proceeds and refunds.
+A single qualifying critical hit that takes a target from full health to zero can trigger a special finish. Try a blunt strike on a skeleton, a cutting strike on a zombie or a fire critical on a creeper. Arrow, frost and lightning finishes have their own conditions. The bodies use the mob’s captured textures, equipment and terrain collisions. These effects are enabled by default.
 
-**The Sundering** gives Port Keys a deeper spatial opening with quieter cracking, distinct travel and closure sounds and a fallback for active shaders. The Astral Codex uses Embercut icons. Press F12 to open it.
+## Rogue
 
-**Worlds and exploration** include larger default land and sea crossings in newly generated Grand Realms, safeguards for saved road connections and unlocked shipwreck treasure, supply and map chests. Existing worlds keep their recorded settings.
+Under the Guard now accepts slashing and stabbing weapons, including the Rogue’s main-hand starter dagger. Leap behind the nearest visible enemy within six blocks for 125% of base physical weapon damage. A critical opening hit clears the one-second cooldown.
 
-Road checks can skip terrain that is still loading. Chest lock changes save without forcing nearby chunks to load for redstone checks. Normal inventory updates remain unchanged.
+## Playtest
 
-Use the matching full build on client and server. Keep a backup before trying a prerelease. Report the exact build, location and activity for any crash or extended pause. A local four-player encounter showed occasional long intervals. Hardware and hosted performance still need review.
+Use Java 21, Minecraft Java Edition 1.21.1 and [Fabric Loader 0.20.1](https://fabricmc.net/use/installer/). Put the full JAR in a separate Fabric profile’s mods folder. Remove older Embercrest JARs from that profile first. Fabric API and Dynamic Trees are bundled. Use matching builds on clients and servers. Back up saves and start with a fresh test world.
 
-## Playtest safely
+Players already on Alpha 14 can use **Update Mod** on the main menu and restart after confirming. The stable installer stays on 9.12.1. For rollback, keep your earlier profile and its original saves.
 
-Use Java 21, Minecraft Java Edition 1.21.1 and [Fabric Loader](https://fabricmc.net/use/installer/) 0.20.1. Start Fabric once in a separate game directory and quit. Put only `embercrest-10.0.0-alpha.14-full.jar` in its mods folder. Fabric API and Dynamic Trees are included. Keep server and clients on the same version.
+Server owners can turn off these finishes with `-Dembercrest.finale.preview=false` or keep visuals only with `-Dembercrest.finale.visualOnly=true`. Clients can use `-Dembercrest.finale.reducedMotion=true`, `-Dembercrest.finale.reducedFlash=true` or `-Dembercrest.finale.lowParticles=true`.
 
-Back up saves and use a fresh test world. To roll back, reopen the previous profile with its untouched saves. The stable installer stays on 9.12.1.
+Some early captures in development showed pauses under load. Hosted multiplayer, hardware-specific performance and shader combinations still need wider playtesting.
 
 ## SHA-256
 
 ```text
-96e428fa2adbad5ede06fe4704c111759f8d2764baa089f60d9325d0495943cf  embercrest-10.0.0-alpha.14-full.jar
+08c3f17ae7985262f6a97ec781e55f483e732287e339c8b3abb66d5a297c0e6b  embercrest-10.0.0-alpha.14.1-full.jar
 ```
-
-[Previous playtest](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/tag/v10.0.0-alpha.13) | [Component notices](CREDITS.md)

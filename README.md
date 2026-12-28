@@ -2,7 +2,9 @@
 
 **[Stable 9.12.1 installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-**[Download Alpha 14 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.14/embercrest-10.0.0-alpha.14-full.jar)** · [Alpha instructions and checksums](alpha/README.md)
+**[Download Alpha 14.1 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.14.1/embercrest-10.0.0-alpha.14.1-full.jar)** · [Alpha instructions and checksums](alpha/README.md)
+
+**Alpha 14.1** brings The Killing Blow to the playtest and lets Rogues use Under the Guard with the starter dagger.
 
 ## Install stable 9.12.1 with one JAR
 
@@ -13,9 +15,9 @@
 
 The installer downloads verified components from GitHub and Modrinth. It keeps a cache in `.embercrest/installer/9.12.1` under your home folder for retries. You can remove that cache once installation succeeds. If setup finds a different file with the same output name, it stops so you can move that file aside. [Installer checksum](installer/INSTALLER-SHA256.txt) · [Game checksum](CHECKSUM.txt)
 
-## Optional public playtest · 10.0.0 Alpha 14
+## Optional public playtest · 10.0.0 Alpha 14.1
 
-**Stable stays on 9.12.1.** Install the [Alpha 14 full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.14/embercrest-10.0.0-alpha.14-full.jar) in a separate, empty Fabric 1.21.1 profile. Start a new test world. Keep existing saves separate. Dynamic Trees and Fabric API are bundled. [Read the Alpha instructions](alpha/README.md) before playing.
+**Stable stays on 9.12.1.** Install the [Alpha 14.1 full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.14.1/embercrest-10.0.0-alpha.14.1-full.jar) in a separate, empty Fabric 1.21.1 profile. Start a new test world. Keep existing saves separate. Dynamic Trees and Fabric API are bundled. [Read the Alpha instructions](alpha/README.md) before playing.
 
 Try a fellowship handoff, a salvage job and a Port Key crossing.
 
