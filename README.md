@@ -2,9 +2,9 @@
 
 **[Stable 9.12.1 installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-**[Download Beta 1 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1/embercrest-10.0.0-beta.1-full.jar)** · [Beta instructions and checksums](beta/README.md)
+**[Download Beta 1.1 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.1/embercrest-10.0.0-beta.1.1-full.jar)** · [Beta instructions and checksums](beta/README.md)
 
-**Beta 1 · The Crucible** speeds up early equipment training, reduces the cost of partial lessons and improves class-matched loot at item levels 1–10.
+**Beta 1.1 · The Crucible** expands Discipline of Arms coverage, fixes loot beams on bodies and bags, adds regional hostility to the zone panel and scales loot labels with distance.
 
 ## Install stable 9.12.1 with one JAR
 
@@ -15,19 +15,11 @@
 
 The installer downloads verified components from GitHub and Modrinth. It keeps a cache in `.embercrest/installer/9.12.1` under your home folder for retries. You can remove that cache once installation succeeds. If setup finds a different file with the same output name, it stops so you can move that file aside. [Installer checksum](installer/INSTALLER-SHA256.txt) · [Game checksum](CHECKSUM.txt)
 
-## Optional public playtest · 10.0.0 Beta 1
+## Update to Beta 1.1
 
-**Stable stays on 9.12.1.** Install the [Beta 1 full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1/embercrest-10.0.0-beta.1-full.jar) in a separate, empty Fabric 1.21.1 profile. Start a new test world. Keep existing saves separate. Dynamic Trees and Fabric API are bundled. [Read the Beta instructions](beta/README.md) before playing.
+Back up your profile first. On **Beta 1** or **Alpha 16.1**, choose **Update Mod** on the main menu, confirm **10.0.0-beta.1.1**, quit fully and relaunch. Check the installed version before entering a world.
 
-## Alpha 16 users · use the existing Update Mod button
-
-Back up your profile and close any other Minecraft sessions. Allow space for the update and rollback.
-
-1. On the main menu, choose **Update Mod** and confirm **10.0.0-alpha.16.1**. Quit fully and relaunch the same profile.
-2. Before loading a world, choose **Update Mod** again. Confirm **10.0.0-beta.1**, quit fully and relaunch.
-3. Check that **Installed** shows **10.0.0-beta.1**. Future Beta updates use that same button.
-
-Alpha 16.1 is a one-time transition with Beta 1 gameplay and updater code. The original Alpha updater only recognizes Alpha versions. If you already have Beta 1, skip these steps. For a fresh install or server, use the [full Beta 1 JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1/embercrest-10.0.0-beta.1-full.jar).
+On **Alpha 16**, use the same button to install **Alpha 16.1** first. Restart, then follow the steps above before loading a world.
 
 We’re still checking long names, subtitles and busy scenes. If you see overlapping text in either build, please [report it](https://github.com/dudeimmike-svg/Embercrest-Playtest/issues/new/choose) with your game version, a screenshot, your resolution and GUI scale.
 
