@@ -1,49 +1,39 @@
-# Embercrest 10.0.0 Alpha 15 · Legends Awaken
+# Embercrest 10.0.0 Alpha 16 · The Discipline of Arms
 
-[Download the Alpha 15 full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.15/embercrest-10.0.0-alpha.15-full.jar)
+[Download the Alpha 16 full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.16/embercrest-10.0.0-alpha.16-full.jar)
 
-## Install or update
+## Find valuable loot at a glance
 
-Use Java 21, Minecraft Java Edition 1.21.1 and [Fabric Loader 0.20.1](https://fabricmc.net/use/installer/). Back up your saves and start with a fresh world in a separate profile. With Minecraft closed, put the full JAR in that profile’s mods folder and move older Embercrest JARs out. Fabric API and Dynamic Trees are bundled. Use the same build on all clients and the server.
+Bodies and loot bags now show a single beam for the highest-tier item that matches your loot settings. Take that item and the beam switches to the next match. When nothing qualifies, the beam disappears. Private bodies only signal their owner. The Atlas still guides you back from a distance.
 
-Alpha 14.1 players can select **Update Mod** in the main menu, confirm the update and restart. The stable installer stays on 9.12.1. Keep your previous profile and its original saves for rollback.
+## Try a different weapon
 
-## The Watching Hunger
+Choose **Arms** beside Race Traits when creating a character. In play, open **Skills & Mastery** or the **Astral Codex** and press **Shift+U**. Tab switches between weapons and armor.
 
-An Enderlord can appear after dark across mapped Overworld level bands. **Enderlords and their summoned Enderlings are always level 60**, even in a level-one area. Ender-Imbued local monsters keep their own levels. Watch for a hovering crown of violet eyes. Move out of the gaze and gravity marks, then look for Enderlings and dark, violet-eyed creatures. Each linked death costs its own Enderlord **2% of its maximum health**. Four kills take 48 HP from a 600 HP boss. A creature leaving the fight gives no kill credit.
+All eight classes can learn every equipment family. Existing level, slot and item rules still apply. Natural and Familiar weapons start at full handling. Other weapons start at 90% damage, reach 95% at 25 practice and reach full power at 50. Your equipped families start at least Practiced when your Arms record is first created.
 
-With mob loot enabled, collect the Watching Eye after the collapse. Craft it with one Port Key. Right-click still uses the familiar route. To travel by Atlas, hold the Watcher's Port Key in your main hand in the Overworld outside a dungeon. Select a destination in the Atlas, press **T** and press **T** again to confirm. Stay still during the channel. The server checks the landing and can refuse an unsafe destination.
+Earn practice through eligible kills, take a lesson or fit gear at a smithing table or anvil. Fitting removes the handling penalty for that family on this character. At Expert in a natural family, try your class signature. At Master, test the class technique on your first successful skill impact with the mastered weapon.
 
-## The Quieting
+## Combat and travel
 
-Hunting ordinary monsters can temporarily quiet their species in a level-band region. Surface, underground and water populations recover separately. Use **/embercrest wilderness hunt** to take a writ and again to collect when complete. A group can thin the same population while each hunter keeps a separate writ.
+* Ward now overlays health. Watch it shrink when a hit breaks through.
+* Rogue **Under the Guard** throws a dagger while you stay in place. Try the starter dagger or a slashing weapon against an enemy within six blocks. Critical hits reset the cooldown.
+* Try a fresh Grand Continents world. Save and quit, reopen the character and check your starter kit, F12 Codex and Arms progress.
 
-## Rings and skills
+## Install and roll back
 
-New Adventurer Rings can favor physical attacks, magic attacks, fire/frost/lightning, nature/shadow/arcane, or healing and shields. Existing unmarked rings keep their physical effect. Equipped skill cooldown reduction applies after flat reductions, up to 20%. Changing equipment leaves an active cooldown intact.
+Use Java 21, Minecraft Java Edition 1.21.1 and [Fabric Loader 0.20.1](https://fabricmc.net/use/installer/). Close Minecraft and back up the entire profile. Put only one Embercrest full JAR in a separate playtest profile's mods folder. Fabric API and Dynamic Trees are bundled. Use the same build on the server and every client.
 
-Fixed a crash when sharing party loot. The campfire and profile list now read the correct character data when showing racial traits.
+Keep your previous JAR and pre-update saves together. Older builds may reject the new Arms data. To roll back, return to the untouched profile and its original saves.
 
-## The Sovereign circuit
+## Known limits
 
-Clear the Bell Warden, Silkfang, Ashmaw, the Rimehart and the Hollow Regent on Sovereign. Each new personal seal points you toward a missing boss while you still have styles to collect. Your guild's timed circuit remains a separate challenge.
+New-character notifications may briefly cover part of the battle log or armor display. If you move unexpectedly after rejoining, please report the seed, coordinates, nearby mobs and whether you took damage. Hosted load, extended progression, hardware coverage and accessibility review remain open.
 
-**Crown Reversal** rewards dodging both hits of a gold or rose attack. Watch for the opening on your action bar, then damage the boss within 30 server ticks (1.5 seconds at normal speed). Your first qualifying hit restores 10% of usable class resource, rounded to a whole point and capped at full. A phase change closes the opening. Thorns and blocked hits cannot spend it.
-
-**All five seals** give you ten extra percentage points on future Sovereign style rolls, including on existing characters. The base chance goes from 20% to 30%. Miss protection still caps at 100%. The fifth clear uses the chance shown before entering. Sigils, summon rates and other tiers keep their normal rules.
-
-**Party credit** survives up to 20 ticks outside the final room's combat radius. Return before the kill. Leaving the area cancels your counter. Death, departure and changing characters do not grant this protection. Finish, contribute 10% boss damage, provide effective healing or meet the tank requirements.
-
-## Other changes carried forward since 14.1
-
-Under the Guard accepts slashing and stabbing weapons including the Rogue starter dagger, scales with Strength and Dexterity and can queue a single hotbar input shortly before cooldown ends. Bandages stack to 16.
-
-## Playtest scope
-
-Use a separate Minecraft 1.21.1 Fabric profile and a backed-up world. Match the mod version on the server and clients. No new save fields are required for Crown progression. This is a prerelease. Hosted load, unaided party progression and broader accessibility and hardware review remain open.
+Alpha 15 players can use **Update Mod** and restart after backing up their saves. This prerelease has limited multiplayer coverage. Stable remains on 9.12.1.
 
 ## SHA-256
 
 ```text
-ed8f65180e9ece764f9827a046f08ccbc02796b65ce4658f8adfaeb566d22027  embercrest-10.0.0-alpha.15-full.jar
+3143774eed6bef3d7e6c0d95be9f7bf44b36d28c1e3aed3316081a8ff452c281  embercrest-10.0.0-alpha.16-full.jar
 ```

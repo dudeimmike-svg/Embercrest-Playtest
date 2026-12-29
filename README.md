@@ -2,9 +2,9 @@
 
 **[Stable 9.12.1 installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-**[Download Alpha 15 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.15/embercrest-10.0.0-alpha.15-full.jar)** · [Alpha instructions and checksums](alpha/README.md)
+**[Download Alpha 16 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.16/embercrest-10.0.0-alpha.16-full.jar)** · [Alpha instructions and checksums](alpha/README.md)
 
-**Alpha 15 · Legends Awaken** adds level-60 Enderlords and Enderlings, the Watcher's Port Key, regional hunting writs, new ring specialties and Crown Reversal. It also fixes campfire and shared-loot crashes.
+**Alpha 16 · The Discipline of Arms** adds equipment training across all classes, loot beams on bodies and bags, Ward on the health bar and a thrown dagger for Under the Guard.
 
 ## Install stable 9.12.1 with one JAR
 
@@ -15,11 +15,11 @@
 
 The installer downloads verified components from GitHub and Modrinth. It keeps a cache in `.embercrest/installer/9.12.1` under your home folder for retries. You can remove that cache once installation succeeds. If setup finds a different file with the same output name, it stops so you can move that file aside. [Installer checksum](installer/INSTALLER-SHA256.txt) · [Game checksum](CHECKSUM.txt)
 
-## Optional public playtest · 10.0.0 Alpha 15
+## Optional public playtest · 10.0.0 Alpha 16
 
-**Stable stays on 9.12.1.** Install the [Alpha 15 full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.15/embercrest-10.0.0-alpha.15-full.jar) in a separate, empty Fabric 1.21.1 profile. Start a new test world. Keep existing saves separate. Dynamic Trees and Fabric API are bundled. [Read the Alpha instructions](alpha/README.md) before playing.
+**Stable stays on 9.12.1.** Install the [Alpha 16 full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-alpha.16/embercrest-10.0.0-alpha.16-full.jar) in a separate, empty Fabric 1.21.1 profile. Start a new test world. Keep existing saves separate. Dynamic Trees and Fabric API are bundled. [Read the Alpha instructions](alpha/README.md) before playing.
 
-Try a fellowship handoff, a salvage job and a Port Key crossing.
+Try an unfamiliar weapon, compare Ward before and after a hit, and check the loot beam after removing a rare item.
 
 We’re still checking long names, subtitles and busy scenes. If you see overlapping text in either build, please [report it](https://github.com/dudeimmike-svg/Embercrest-Playtest/issues/new/choose) with your game version, a screenshot, your resolution and GUI scale.
 
