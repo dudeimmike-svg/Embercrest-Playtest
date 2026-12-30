@@ -2,6 +2,14 @@
 
 [Download the full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.7/embercrest-10.0.0-beta.1.7-full.jar)
 
+## The Celestial Passage
+
+- Follow the beam up and back down during teleportation. The camera eases into your character’s view. Reduced motion keeps the camera centered.
+- Call or dismiss your drake from Companions. Kilnwing banking, gliding and rider posture have been updated.
+- Downed characters crawl and cannot mine. Last Breath now defaults to J, leaving H for the HUD.
+
+**Already on Beta 1.7?** Update Mod skips builds with the same version. Back up your profile, close Minecraft and replace your existing Embercrest JAR in `mods` with the [refreshed full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.7/embercrest-10.0.0-beta.1.7-full.jar). Keep only one Embercrest JAR. The new SHA-256 starts with `bb533d8be9b7`.
+
 ## Flight and companions
 
 - From Mage level 20, your Kilnwing circles above you while you travel. It flies closer in combat and looks for safe ground after two seconds at rest. Landed dragons fold their wings.
@@ -26,4 +34,4 @@ Use Minecraft Java 1.21.1, Java 21 and [Fabric Loader 0.20.1](https://fabricmc.n
 
 This is a playtest. Use a disposable world and keep backups. Headless checks passed. Live mounted flight, graphical recovery, reconnect and new-character checks, hosted play and long-term balance remain open.
 
-Full JAR SHA-256 `378b102498a4f7480d615d34ecacde05cb21e977e563e7036d08c3ecf1ab92d6`
+Full JAR SHA-256 `bb533d8be9b792961d0358cc0fe86f540c2b3f5fe824c1862b611f0b656476e7`

@@ -4,6 +4,14 @@
 
 **[Download Beta 1.7 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.7/embercrest-10.0.0-beta.1.7-full.jar)** · [Beta instructions and checksums](beta/README.md)
 
+## The Celestial Passage
+
+- Follow the beam up and back down during teleportation. The camera eases into your character’s view. Reduced motion keeps the camera centered.
+- Call or dismiss your drake from Companions. Kilnwing banking, gliding and rider posture have been updated.
+- Downed characters crawl and cannot mine. Last Breath now defaults to J, leaving H for the HUD.
+
+**Already on Beta 1.7?** Update Mod skips builds with the same version. Back up your profile, close Minecraft and replace your existing Embercrest JAR in `mods` with the [refreshed full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.7/embercrest-10.0.0-beta.1.7-full.jar). Keep only one Embercrest JAR. The new SHA-256 starts with `bb533d8be9b7`.
+
 **Beta 1.7** updates Kilnwing flight, Voidling movement, gear and skill scaling. Untreated bleeding can now kill you.
 
 ## Install stable 9.12.1 with one JAR
