@@ -1,18 +1,21 @@
-# Embercrest Beta 1.6
+# Embercrest Beta 1.7
 
-[Download the full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.6/embercrest-10.0.0-beta.1.6-full.jar)
+[Download the full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.7/embercrest-10.0.0-beta.1.7-full.jar)
 
-## Skills and quests
+## Flight and companions
 
-- Hold Shift over a skill to see gear scaling. Oath Chain and Cathedral Step now apply Holy bonuses to the strike and Fire bonuses to the follow-up hit.
-- Villager markers check local offers and journal eligibility. Completed secondary quests can show a turn-in marker. Courier directions point to the destination mayor.
-- Includes automatic mining tool selection from Packs, party location markers and the Last Breath revive system.
+- From Mage level 20, your Kilnwing circles above you while you travel. It flies closer in combat and looks for safe ground after two seconds at rest. Landed dragons fold their wings.
+- Tap Space to jump or hold it to take off and climb. Crouch to descend. W accelerates, releasing W keeps your glide speed, and S brakes to a hover. A and D bank through turns. Use the ride or land binding or `/embercrest kilnwing land` to land and dismount.
+- Voidlings stretch over ledges and can find eligible undead across uneven terrain.
+- **Bleeding can kill you.** A fatal bleed bypasses Last Breath. Use a bandage before you run out of health.
 
-This playtest passed targeted headless checks. Some conditional skill effects still need review. Graphical and hosted multiplayer checks remain open.
+## Gear and progression
 
-## Update to Beta 1.6
+Try new gear aspects, inspect rolls with a town trader, and use Shift + Save for equipment and HUD presets. Practice controls let you compare builds against different levels and defenses. This build also updates Discipline progression, skill scaling and quest hand-ins.
 
-Back up your profile first. On **Beta 1**, **Beta 1.1**, **Beta 1.2**, **Beta 1.3**, **Beta 1.4**, **Beta 1.5** or **Alpha 16.1**, choose **Update Mod** on the main menu, confirm **10.0.0-beta.1.6**, quit fully and relaunch. Check the installed version before entering a world.
+## Update to Beta 1.7
+
+Back up your profile first. On **Beta 1**, **Beta 1.1**, **Beta 1.2**, **Beta 1.3**, **Beta 1.4**, **Beta 1.5**, **Beta 1.6** or **Alpha 16.1**, choose **Update Mod** on the main menu, confirm **10.0.0-beta.1.7**, quit fully and relaunch. Check the installed version before entering a world.
 
 On **Alpha 16**, use the same button to install **Alpha 16.1** first. Restart, then follow the steps above before loading a world.
 
@@ -23,4 +26,4 @@ Use Minecraft Java 1.21.1, Java 21 and [Fabric Loader 0.20.1](https://fabricmc.n
 
 This is a playtest. Use a disposable world and keep backups. Headless checks passed. Live mounted flight, graphical recovery, reconnect and new-character checks, hosted play and long-term balance remain open.
 
-Full JAR SHA-256 `ec7ad1da736609457bf646d6842576b740b6174279f511ca5d615996117a8269`
+Full JAR SHA-256 `378b102498a4f7480d615d34ecacde05cb21e977e563e7036d08c3ecf1ab92d6`
