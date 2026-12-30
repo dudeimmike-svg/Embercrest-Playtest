@@ -2,9 +2,9 @@
 
 **[Stable 9.12.1 installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-**[Download Beta 1.5 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.5/embercrest-10.0.0-beta.1.5-full.jar)** · [Beta instructions and checksums](beta/README.md)
+**[Download Beta 1.6 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.6/embercrest-10.0.0-beta.1.6-full.jar)** · [Beta instructions and checksums](beta/README.md)
 
-**Beta 1.5** introduces the Mage’s Kilnwing, the Necromancer’s Voidling, town specialties and regional reputation.
+**Beta 1.6** updates skill scaling, villager quest markers and turn-in directions.
 
 ## Install stable 9.12.1 with one JAR
 
@@ -15,9 +15,9 @@
 
 The installer downloads verified components from GitHub and Modrinth. It keeps a cache in `.embercrest/installer/9.12.1` under your home folder for retries. You can remove that cache once installation succeeds. If setup finds a different file with the same output name, it stops so you can move that file aside. [Installer checksum](installer/INSTALLER-SHA256.txt) · [Game checksum](CHECKSUM.txt)
 
-## Update to Beta 1.5
+## Update to Beta 1.6
 
-Back up your profile first. On **Beta 1**, **Beta 1.1**, **Beta 1.2**, **Beta 1.3**, **Beta 1.4** or **Alpha 16.1**, choose **Update Mod** on the main menu, confirm **10.0.0-beta.1.5**, quit fully and relaunch. Check the installed version before entering a world.
+Back up your profile first. On **Beta 1**, **Beta 1.1**, **Beta 1.2**, **Beta 1.3**, **Beta 1.4**, **Beta 1.5** or **Alpha 16.1**, choose **Update Mod** on the main menu, confirm **10.0.0-beta.1.6**, quit fully and relaunch. Check the installed version before entering a world.
 
 On **Alpha 16**, use the same button to install **Alpha 16.1** first. Restart, then follow the steps above before loading a world.
 
