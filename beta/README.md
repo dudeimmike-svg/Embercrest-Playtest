@@ -1,6 +1,6 @@
-# Embercrest Beta 1.7
+# Embercrest Beta 1.8
 
-[Download the full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.7/embercrest-10.0.0-beta.1.7-full.jar)
+[Download the full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.8/embercrest-10.0.0-beta.1.8-full.jar)
 
 ## The Celestial Passage
 
@@ -8,7 +8,7 @@
 - Call or dismiss your drake from Companions. Kilnwing banking, gliding and rider posture have been updated.
 - Downed characters crawl and cannot mine. Last Breath now defaults to J, leaving H for the HUD.
 
-**Already on Beta 1.7?** Update Mod skips builds with the same version. Back up your profile, close Minecraft and replace your existing Embercrest JAR in `mods` with the [refreshed full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.7/embercrest-10.0.0-beta.1.7-full.jar). Keep only one Embercrest JAR. The new SHA-256 starts with `bb533d8be9b7`.
+**Upgrading from Beta 1.7?** Back up your profile, select **Update Mod**, confirm **10.0.0-beta.1.8**, quit fully and relaunch. This release gives the refreshed Beta 1.7 build a new version so the updater can install it.
 
 ## Flight and companions
 
@@ -21,9 +21,9 @@
 
 Try new gear aspects, inspect rolls with a town trader, and use Shift + Save for equipment and HUD presets. Practice controls let you compare builds against different levels and defenses. This build also updates Discipline progression, skill scaling and quest hand-ins.
 
-## Update to Beta 1.7
+## Update to Beta 1.8
 
-Back up your profile first. On **Beta 1**, **Beta 1.1**, **Beta 1.2**, **Beta 1.3**, **Beta 1.4**, **Beta 1.5**, **Beta 1.6** or **Alpha 16.1**, choose **Update Mod** on the main menu, confirm **10.0.0-beta.1.7**, quit fully and relaunch. Check the installed version before entering a world.
+Back up your profile first. On **Beta 1**, **Beta 1.1**, **Beta 1.2**, **Beta 1.3**, **Beta 1.4**, **Beta 1.5**, **Beta 1.6**, **Beta 1.7** or **Alpha 16.1**, choose **Update Mod** on the main menu, confirm **10.0.0-beta.1.8**, quit fully and relaunch. Check the installed version before entering a world.
 
 On **Alpha 16**, use the same button to install **Alpha 16.1** first. Restart, then follow the steps above before loading a world.
 
@@ -32,6 +32,6 @@ On **Alpha 16**, use the same button to install **Alpha 16.1** first. Restart, t
 
 Use Minecraft Java 1.21.1, Java 21 and [Fabric Loader 0.20.1](https://fabricmc.net/use/installer/). Put the full JAR in a separate test profile’s mods folder. Keep only one Embercrest JAR. Fabric API and Dynamic Trees are bundled. Match server and client versions. The 9.12.1 installer remains on the stable channel.
 
-This is a playtest. Use a disposable world and keep backups. Headless checks passed. Live mounted flight, graphical recovery, reconnect and new-character checks, hosted play and long-term balance remain open.
+This is a playtest. Use a disposable world and keep backups. The package was checked against the refreshed Beta 1.7 build, which passed headless checks. Only version labels changed. Live mounted flight, graphical recovery, reconnect and new-character checks, hosted play and long-term balance remain open.
 
-Full JAR SHA-256 `bb533d8be9b792961d0358cc0fe86f540c2b3f5fe824c1862b611f0b656476e7`
+Full JAR SHA-256 `11d5638e01ed7c8710c9a7aa065262b1bef818734ae6581b16253838c1aecd47`
