@@ -2,17 +2,17 @@
 
 **[Stable 9.12.1 installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-**[Download Beta 1.8 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.8/embercrest-10.0.0-beta.1.8-full.jar)** · [Beta instructions and checksums](beta/README.md)
+**[Download Beta 1.9 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.9/embercrest-10.0.0-beta.1.9-full.jar)** · [Beta instructions and checksums](beta/README.md)
 
-## The Celestial Passage
+## The Hall of Embers
 
-- Follow the beam up and back down during teleportation. The camera eases into your character’s view. Reduced motion keeps the camera centered.
-- Call or dismiss your drake from Companions. Kilnwing banking, gliding and rider posture have been updated.
-- Downed characters crawl and cannot mine. Last Breath now defaults to J, leaving H for the HUD.
+Choose a character before entering a multiplayer world. Each account starts with eight slots by default. Use **Change Character** in the pause menu to return to the Hall. Outside town, stand still for ten seconds. Leave combat and finish any active interactions first.
 
-**Upgrading from Beta 1.7?** Back up your profile, select **Update Mod**, confirm **10.0.0-beta.1.8**, quit fully and relaunch. This release gives the refreshed Beta 1.7 build a new version so the updater can install it.
+- Preview your characters around the campfire and inspect equipped items.
+- Keep separate inventories, locations and progression for each character.
+- Restore a deleted character from the Hall within seven days by default.
 
-**Beta 1.8** updates Kilnwing flight, Voidling movement, gear and skill scaling. Untreated bleeding can now kill you.
+**Multiplayer playtest** · Update both server and clients. Back up the complete server world and test on an isolated copy first. Live network play, legacy migration and full ownership isolation are still under review.
 
 ## Install stable 9.12.1 with one JAR
 
@@ -23,13 +23,11 @@
 
 The installer downloads verified components from GitHub and Modrinth. It keeps a cache in `.embercrest/installer/9.12.1` under your home folder for retries. You can remove that cache once installation succeeds. If setup finds a different file with the same output name, it stops so you can move that file aside. [Installer checksum](installer/INSTALLER-SHA256.txt) · [Game checksum](CHECKSUM.txt)
 
-## Update to Beta 1.8
+## Update to Beta 1.9
 
-Back up your profile first. On **Beta 1**, **Beta 1.1**, **Beta 1.2**, **Beta 1.3**, **Beta 1.4**, **Beta 1.5**, **Beta 1.6**, **Beta 1.7** or **Alpha 16.1**, choose **Update Mod** on the main menu, confirm **10.0.0-beta.1.8**, quit fully and relaunch. Check the installed version before entering a world.
+Back up your profile. From Beta 1.8 or an earlier supported beta, select **Update Mod**, confirm **10.0.0-beta.1.9**, quit fully and relaunch. Check the installed version before opening a world.
 
-On **Alpha 16**, use the same button to install **Alpha 16.1** first. Restart, then follow the steps above before loading a world.
-
-We’re still checking long names, subtitles and busy scenes. If you see overlapping text in either build, please [report it](https://github.com/dudeimmike-svg/Embercrest-Playtest/issues/new/choose) with your game version, a screenshot, your resolution and GUI scale.
+On Alpha 16, install Alpha 16.1 with the same button first, restart and then update to Beta 1.9.
 
 ## Realms in 9.12.1
 

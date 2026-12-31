@@ -1,37 +1,25 @@
-# Embercrest Beta 1.8
+# Embercrest Beta 1.9
 
-[Download the full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.8/embercrest-10.0.0-beta.1.8-full.jar)
+[Download the full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.9/embercrest-10.0.0-beta.1.9-full.jar)
 
-## The Celestial Passage
+## The Hall of Embers
 
-- Follow the beam up and back down during teleportation. The camera eases into your character’s view. Reduced motion keeps the camera centered.
-- Call or dismiss your drake from Companions. Kilnwing banking, gliding and rider posture have been updated.
-- Downed characters crawl and cannot mine. Last Breath now defaults to J, leaving H for the HUD.
+Choose a character before entering a multiplayer world. Each account starts with eight slots by default. Use **Change Character** in the pause menu to return to the Hall. Outside town, stand still for ten seconds. Leave combat and finish any active interactions first.
 
-**Upgrading from Beta 1.7?** Back up your profile, select **Update Mod**, confirm **10.0.0-beta.1.8**, quit fully and relaunch. This release gives the refreshed Beta 1.7 build a new version so the updater can install it.
+- Preview your characters around the campfire and inspect equipped items.
+- Keep separate inventories, locations and progression for each character.
+- Restore a deleted character from the Hall within seven days by default.
 
-## Flight and companions
+**Multiplayer playtest** · Update both server and clients. Back up the complete server world and test on an isolated copy first. Live network play, legacy migration and full ownership isolation are still under review.
 
-- From Mage level 20, your Kilnwing circles above you while you travel. It flies closer in combat and looks for safe ground after two seconds at rest. Landed dragons fold their wings.
-- Tap Space to jump or hold it to take off and climb. Crouch to descend. W accelerates, releasing W keeps your glide speed, and S brakes to a hover. A and D bank through turns. Use the ride or land binding or `/embercrest kilnwing land` to land and dismount.
-- Voidlings stretch over ledges and can find eligible undead across uneven terrain.
-- **Bleeding can kill you.** A fatal bleed bypasses Last Breath. Use a bandage before you run out of health.
+## Update to Beta 1.9
 
-## Gear and progression
+Back up your profile. From Beta 1.8 or an earlier supported beta, select **Update Mod**, confirm **10.0.0-beta.1.9**, quit fully and relaunch. Check the installed version before opening a world.
 
-Try new gear aspects, inspect rolls with a town trader, and use Shift + Save for equipment and HUD presets. Practice controls let you compare builds against different levels and defenses. This build also updates Discipline progression, skill scaling and quest hand-ins.
+On Alpha 16, install Alpha 16.1 with the same button first, restart and then update to Beta 1.9.
 
-## Update to Beta 1.8
+## Fresh installation
 
-Back up your profile first. On **Beta 1**, **Beta 1.1**, **Beta 1.2**, **Beta 1.3**, **Beta 1.4**, **Beta 1.5**, **Beta 1.6**, **Beta 1.7** or **Alpha 16.1**, choose **Update Mod** on the main menu, confirm **10.0.0-beta.1.8**, quit fully and relaunch. Check the installed version before entering a world.
+Use Minecraft Java 1.21.1, Java 21 and [Fabric Loader 0.20.1](https://fabricmc.net/use/installer/). Put the full JAR in a separate test profile’s mods folder. Keep one Embercrest JAR. Fabric API and Dynamic Trees are bundled.
 
-On **Alpha 16**, use the same button to install **Alpha 16.1** first. Restart, then follow the steps above before loading a world.
-
-## Fresh installs and servers
-
-
-Use Minecraft Java 1.21.1, Java 21 and [Fabric Loader 0.20.1](https://fabricmc.net/use/installer/). Put the full JAR in a separate test profile’s mods folder. Keep only one Embercrest JAR. Fabric API and Dynamic Trees are bundled. Match server and client versions. The 9.12.1 installer remains on the stable channel.
-
-This is a playtest. Use a disposable world and keep backups. The package was checked against the refreshed Beta 1.7 build, which passed headless checks. Only version labels changed. Live mounted flight, graphical recovery, reconnect and new-character checks, hosted play and long-term balance remain open.
-
-Full JAR SHA-256 `11d5638e01ed7c8710c9a7aa065262b1bef818734ae6581b16253838c1aecd47`
+Full JAR SHA-256 `5082dad1a5e177405e2291d976fd31d14c3143b6908ef7c0b1d2b8f24cd73ac6`
