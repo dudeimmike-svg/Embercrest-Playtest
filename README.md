@@ -2,23 +2,22 @@
 
 **[Stable 9.12.1 installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-**[Download Beta 1.10 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.10/embercrest-10.0.0-beta.1.10-full.jar)** · [Beta instructions and checksums](beta/README.md)
+**[Download Beta 1.12 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.12/embercrest-10.0.0-beta.1.12-full.jar)** · [Beta instructions and checksums](beta/README.md)
 
-## The Weight of Motion
+## Steel in Motion
 
-Jump toward a one-block ledge to step up or vault it. Your approach speed determines the move. Keep forward held to carry momentum through a clear landing.
+- Blades, daggers and heavy weapons now move through the swing and recovery at different speeds. Their hit timing stays the same.
+- Shield blocks and direct hits get different reactions. Watch the guard give on impact and listen for the difference between cloth, leather and metal. Nearby players see the reaction too.
+- Mage, Priest, Necromancer and Druid casts have revised follow-through. Flying Kilnwings lean into the bite.
+- Includes the movement and combat updates since Beta 1.12. Watch for smoother transitions between strides and attacks, revised crouching and ledge contact, updated Warrior item descriptions and Voidling possession fixes for eligible starter undead.
 
-- Hold jump toward a two-block ledge to climb. Release at the catch to hang briefly, move sideways along solid support or crouch to drop.
-- Open **Skills & Mastery → Spell effects → Movement** to adjust the camera, first-person legs and traversal assistance.
-- Equip the Warrior's **Brute Strike** or **Endless Steel** on the active bar to trigger it from melee attacks without spending Rage. This build also includes new signature armor set effects.
+**Playtest** · Back up your worlds and character data. Use matching client and server versions. Please report clipping with your race, gear and view. Hosted latency, crowded-server performance, shaders and extended save compatibility still need review.
 
-**Playtest** · Back up worlds and profiles. Use matching client and server builds. Visual fit, multiplayer latency and performance on populated servers still need playtesting.
+## Update to Beta 1.12
 
-## Update to Beta 1.10
+Back up your profile. From an earlier supported beta, select **Update Mod**, confirm **10.0.0-beta.1.12**, quit fully and relaunch. Check the installed version before opening a world.
 
-Back up your profile. From Beta 1.9 or an earlier supported beta, select **Update Mod**, confirm **10.0.0-beta.1.10**, quit fully and relaunch. Check the installed version before opening a world.
-
-On Alpha 16, install Alpha 16.1 with the same button first, restart and then update to Beta 1.10.
+On Alpha 16, install Alpha 16.1 with the same button first, restart and then update to Beta 1.12.
 
 ## Install stable 9.12.1 with one JAR
 
@@ -29,11 +28,6 @@ On Alpha 16, install Alpha 16.1 with the same button first, restart and then upd
 
 The installer downloads verified components from GitHub and Modrinth. It keeps a cache in `.embercrest/installer/9.12.1` under your home folder for retries. You can remove that cache once installation succeeds. If setup finds a different file with the same output name, it stops so you can move that file aside. [Installer checksum](installer/INSTALLER-SHA256.txt) · [Game checksum](CHECKSUM.txt)
 
-## Update to Beta 1.9
-
-Back up your profile. From Beta 1.8 or an earlier supported beta, select **Update Mod**, confirm **10.0.0-beta.1.9**, quit fully and relaunch. Check the installed version before opening a world.
-
-On Alpha 16, install Alpha 16.1 with the same button first, restart and then update to Beta 1.9.
 
 ## Realms in 9.12.1
 
