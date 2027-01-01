@@ -1,1 +1,1 @@
-f6c9942ca13228d65b89fd7b212144ee7cee5dc71fc68951f2c137471b900a33  embercrest-10.0.0-beta.1.20-full.jar
+dab0d7119bde9230a47922e493403b152228d7d52b0a638caf7acb62ad5d4fb3  embercrest-10.0.0-beta.1.21-full.jar

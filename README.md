@@ -2,35 +2,24 @@
 
 **[Stable 9.12.1 installer](https://github.com/dudeimmike-svg/Embercrest-Playtest/raw/refs/heads/main/installer/Embercrest-9.12.1-Installer.jar)** · [Playtest ZIP](https://github.com/dudeimmike-svg/Embercrest-Playtest/archive/refs/heads/main.zip) · [Offline wiki](Wiki.html) · [Player checks](TESTING.md) · [Release checksum](CHECKSUM.txt) · [Dependencies](DEPENDENCIES.md) · [Server updates](server/README.md)
 
-**[Download Beta 1.20 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.20/embercrest-10.0.0-beta.1.20-full.jar)** · [Beta instructions and checksums](beta/README.md)
+**[Download Beta 1.21 Full JAR](https://github.com/dudeimmike-svg/Embercrest-Playtest/releases/download/v10.0.0-beta.1.21/embercrest-10.0.0-beta.1.21-full.jar)** · [Beta instructions and checksums](beta/README.md)
 
-## The Final Tempering
+## The Living Form
 
-This playtest brings together the work from Beta 1.17 through 1.20.
+Choose **Form** during character creation, or open **Effects → Movement → Appearance** to revisit an existing hero. All nine playable races have more detailed faces, bodies and hands. Adjust your features, markings and colors, then check how your character looks in motion.
 
-### The Wild Dominion
-Open **Journal & Atlas → Towns → The Wild Dominion**. Study wildlife in sight within 12 blocks. The first sighting of each family raises Warden standing. Hunting increases pressure around the nearest market. Study wary wildlife from at least four blocks away. Bring two of the listed foods to help the habitat recover.
+- Characters shift their grip and stance with weapons, shields and spells. Two-handed weapons rest diagonally across the body, with the supporting hand farther up the handle.
+- Crouching, joints and facial movement have been refined. Distant characters use simpler meshes to reduce rendering work.
+- For legendary binding, crouch and interact at the smith with matching gear and three different seals. Eligible interactions now reach binding before the ordinary smithing menu.
+- Ruins can appear in more newly generated areas. Harbor spacing now accounts for whether a site can actually become a port.
 
-After two studies, ride a horse or Kilnwing within 32 blocks of a market and choose **Survey**. Ride at least 96 blocks from that start, staying in the same habitat, and survey again for civic support. Depleted groups must recover first.
+**Playtest notice** · Back up worlds and profiles before updating. Use the same full JAR on the server and every client. Crowded scenes can run slower with shaders. A local crowd comparison with Complementary Unbound measured a median of 21 FPS against 35 FPS on Beta 1.20. Try standard lighting if you see a slowdown. Long sessions, hosted multiplayer and wider equipment and shader combinations remain under review.
 
-### United Kingdoms
-Go to **Community → Factions → United Kingdoms**. A fellowship founder with at least one other member can claim a market hall for seven days. Alternate builders with 8 oak planks, 4 bread, then 2 iron ingots. Each stage improves daily standing. Yield ends the term. Private homes and storage stay private.
+## Update to Beta 1.21
 
-### Legends Awaken
-Open **Community → Factions → Legends Awaken**. At level 50 you can pledge to face extra attacks from the Enderlord. Strike it or sever a link, then escape the violet ring by moving three blocks within two seconds. Stay active until victory. Only pledged fighters take ring damage.
+Back up your profile. From an earlier supported beta, select **Update Mod**, confirm **10.0.0-beta.1.21**, quit fully and relaunch. Check the installed version before opening a world.
 
-Earn shared victory credit on Sovereign difficulty or clear three distinct Sovereign sites. Each of the three feats rewards faction standing once.
-
-### Movement, menus and loot
-Shallow road joins have less effect on the torso. Journal actions have clearer keyboard prompts and confirmation cues. Loot beams reuse the item details received from the server.
-
-Back up your worlds and profiles before updating. Use matching client and server builds. This is a prerelease. Hosted capacity, long-term balance and full shader coverage remain under review.
-
-## Update to Beta 1.20
-
-Back up your profile. From an earlier supported beta, select **Update Mod**, confirm **10.0.0-beta.1.20**, quit fully and relaunch. Check the installed version before opening a world.
-
-On Alpha 16, install Alpha 16.1 with the same button first, restart and then update to Beta 1.20.
+On Alpha 16, install Alpha 16.1 with the same button first, restart and then update to Beta 1.21.
 
 ## Install stable 9.12.1 with one JAR
 
